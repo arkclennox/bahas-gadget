@@ -7,7 +7,9 @@
     "build": "next build",
     "start": "next start",
     "postinstall": "prisma generate",
-    "seed": "npx ts-node --compiler-options '{\"module\":\"CommonJS\"}' prisma/seed.ts"
+    "seed": "npx ts-node --compiler-options '{\"module\":\"CommonJS\"}' prisma/seed.ts",
+    "build:static": "prisma generate && node scripts/build-static.mjs",
+    "deploy:static": "npm run build:static && wrangler deploy"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.7.0",
@@ -31,6 +33,7 @@
     "dotenv": "^17.4.2",
     "tailwindcss": "^4",
     "ts-node": "^10.9.2",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.172.0"
   }
 }

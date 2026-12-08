@@ -18,8 +18,19 @@ API key disimpan di database dan bisa dinonaktifkan kapan saja. Jika key tidak v
 
 ## Base URL
 
-- **Production:** `https://bahasgadget.com`
-- **Development:** `http://localhost:3000` (jalankan `npm run dev`)
+- **Gunakan:** `http://localhost:3000` — jalankan `npm run dev` di komputer yang punya `.env.local`.
+- `https://bahasgadget.com` adalah situs statis (Cloudflare) dan **tidak punya API**. Request ke `/api/...` di sana akan gagal.
+
+Konten yang dikirim lewat API langsung masuk ke database, tapi baru tampil di
+bahasgadget.com setelah situs dibangun ulang dan dipublikasikan:
+
+```
+npm run deploy:static
+```
+
+Agent sebaiknya menjalankan perintah itu sekali setelah selesai mengirim satu
+batch konten (bukan setelah setiap artikel), karena satu kali publish memakan
+beberapa menit.
 
 ---
 
