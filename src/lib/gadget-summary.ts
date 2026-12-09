@@ -8,7 +8,14 @@ function spec(specs: unknown, group: string, key: string): string | null {
   const v = g[key]
   if (typeof v !== 'string') return null
   const t = v.trim()
-  return t && !/^(n\/a|no|tidak|tidak ada|-)$/i.test(t) ? t : null
+  return t && !/^(n\/a|no|tidak|tidak ada|tidak diumumkan|-)$/i.test(t) ? t : null
+}
+
+/** First clause of a spec value: before ";" or " + ", without notes in brackets. */
+function lead(v: string | null | undefined): string | null {
+  if (!v) return null
+  const t = v.split(/;| \+ /)[0].replace(/\s*\([^)]*\)?/g, '').replace(/\s+/g, ' ').trim()
+  return t || null
 }
 
 /**
@@ -18,19 +25,19 @@ function spec(specs: unknown, group: string, key: string): string | null {
  */
 export function specSummary(specs: unknown): string | null {
   const parts: string[] = []
-  const size = spec(specs, 'Layar', 'Ukuran')?.split(',')[0].replace(/\binches\b/i, 'inci')
-  const panel = spec(specs, 'Layar', 'Tipe')?.split(',')[0]
+  const size = lead(spec(specs, 'Layar', 'Ukuran')?.split(',')[0].replace(/\binches\b/i, 'inci'))
+  const panel = lead(spec(specs, 'Layar', 'Tipe')?.split(',')[0])
   if (size || panel) parts.push(['layar', size, panel].filter(Boolean).join(' '))
   const chip = spec(specs, 'Platform', 'Chipset')
     ?.replace(/\s*\([^)]*\)/g, '')
     .replace(/\bSM\d{4}[-\w]*\s*/g, '')
     .trim()
   if (chip) parts.push(chip)
-  const ram = spec(specs, 'Memori', 'RAM')?.replace(/\s*LPDDR\S*/gi, '').replace(/\s*RAM\b/gi, '').trim()
+  const ram = lead(spec(specs, 'Memori', 'RAM')?.replace(/\s*LPDDR\S*/gi, '').replace(/\s*RAM\b/gi, ''))?.replace(/,\s*$/, '')
   if (ram) parts.push(`RAM ${ram}`)
   const cam = spec(specs, 'Kamera Utama', 'Konfigurasi')?.match(/^\d+(?:\.\d+)?\s?MP/i)?.[0]
   if (cam) parts.push(`kamera utama ${cam.replace(/\s/g, '')}`)
-  const batt = spec(specs, 'Baterai', 'Kapasitas')
+  const batt = lead(spec(specs, 'Baterai', 'Kapasitas'))
   if (batt) parts.push(`baterai ${batt}`)
   if (!parts.length) return null
   let s = parts.join(', ') + '.'
