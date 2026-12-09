@@ -1,0 +1,24 @@
+# SEO Roast Roadmap: bahasgadget.com (2026-12-09)
+
+Verdict: Google can crawl every page, but nothing on them is something GSMArena didn't publish first.
+
+Checked: robots.txt (default-allow, private paths only), sitemap (113 URLs, all 200), unknown URLs return a real 404, every crawler (Googlebot, Bingbot, OAI-SearchBot, PerplexityBot, Claude-SearchBot) gets 200, content is in the static HTML (no JS needed), every page has its own canonical (fixed in PR #2). No Search Console or backlink data was available for this audit.
+
+| # | Tier | Issue | Revenue impact | Fix | Owner | Status |
+|---|---|---|---|---|---|---|
+| 1 | REVENUE | 96 of 99 gadget pages showed the stock line "Smartphone Xiaomi Xiaomi Redmi Watch 6." as meta description and intro, even for watches and tablets | Search snippets looked broken, so few clicks even when the page ranks | Spec summary from the spec table (screen, chipset, RAM, camera, battery, release) for the description and intro; titles "{Gadget}: Spesifikasi Lengkap" | agent | shipped |
+| 2 | REVENUE | No H1 on /gadgets, /articles, /reviews, /compare; the homepage H1 was the lead article's title; /rankings said "April 2026 · diperbarui bulanan" | Pages don't state their topic; a stale date claim reads as an abandoned site | H1 on every page, site-level H1 on the homepage, stale month removed | agent | shipped |
+| 3 | REVENUE | 9 pages (gadgets, articles, rankings, compare, contact, …) reused the homepage meta description | Google shows the same snippet for different pages | Own description per page | agent | shipped |
+| 4 | COMPOUNDING | No structured data anywhere | Articles can't get article rich results; weaker signals for AI answers | Organization + WebSite (homepage), Article (articles), BreadcrumbList (gadgets, articles) | agent | shipped |
+| 5 | REVENUE | All 99 gadget pages are spec tables taken from GSMArena, with photos loaded straight from fdn2.gsmarena.com. Price is empty on 99/99 | Google already has the original; duplicate spec pages rarely rank, so the site gets almost no search traffic | Add what GSMArena doesn't have, per gadget: official Indonesian price, availability, 2-3 paragraph verdict, pros/cons. Start with the 10 phones people search most right now | editor | next |
+| 6 | REVENUE | Only 3 articles, all about 2025 phones (S25 Ultra, iPhone 16 Pro Max, "Panduan 2025") | No pages for the queries that bring readers: "HP terbaik 3 jutaan", "X vs Y" | Monthly buying guides by price band and comparison articles, each linking to the gadget pages | editor | next |
+| 7 | REVENUE | /rankings sorts by rating, but only 4 of 99 gadgets have a rating | The "ranking" is mostly an arbitrary order | Rate every gadget, or show only rated ones | editor | next |
+| 8 | COMPOUNDING | Gadget photos are hotlinked from gsmarena.com | If GSMArena blocks hotlinking, every gadget image breaks at once | Copy cover images to your own storage (Supabase Storage) | agent | next |
+| 9 | COMPOUNDING | Category data is wrong: watches (e.g. Redmi Watch 6) are stored as "smartphone" | Wrong filters, wrong rankings | Add a "smartwatch" category and fix those rows in admin | editor | next |
+| 10 | COMPOUNDING | Indexing and backlinks unknown: no Search Console or Bing Webmaster data | Can't tell which pages Google indexed or why | Verify the domain in Google Search Console and Bing Webmaster Tools (free), submit /sitemap.xml, check "Pages" after 2 weeks | owner | next |
+
+## Fluff (ignore until rows above ship)
+- Breadcrumb says "Front page" (English) on an Indonesian site.
+- Some gadget meta descriptions run past 160 characters.
+- No llms.txt.
+- `Host:` line in robots.txt is only read by Yandex.

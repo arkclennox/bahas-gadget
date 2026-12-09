@@ -1,0 +1,65 @@
+import { gadgetFullName } from './gadget-name'
+
+type SpecGroups = Record<string, Record<string, string | null> | string | null>
+
+function spec(specs: unknown, group: string, key: string): string | null {
+  const g = (specs as SpecGroups | null)?.[group]
+  if (!g || typeof g !== 'object') return null
+  const v = g[key]
+  if (typeof v !== 'string') return null
+  const t = v.trim()
+  return t && !/^(n\/a|no|tidak|tidak ada|-)$/i.test(t) ? t : null
+}
+
+/**
+ * One-sentence spec summary built from the spec table, e.g.
+ * "layar 6.8 inci LTPO OLED, Google Tensor G4, RAM 16GB, kamera utama 50MP,
+ * baterai 5060 mAh. Rilis Agustus 2024."
+ */
+export function specSummary(specs: unknown): string | null {
+  const parts: string[] = []
+  const size = spec(specs, 'Layar', 'Ukuran')?.split(',')[0].replace(/\binches\b/i, 'inci')
+  const panel = spec(specs, 'Layar', 'Tipe')?.split(',')[0]
+  if (size || panel) parts.push(['layar', size, panel].filter(Boolean).join(' '))
+  const chip = spec(specs, 'Platform', 'Chipset')
+    ?.replace(/\s*\([^)]*\)/g, '')
+    .replace(/\bSM\d{4}[-\w]*\s*/g, '')
+    .trim()
+  if (chip) parts.push(chip)
+  const ram = spec(specs, 'Memori', 'RAM')?.replace(/\s*LPDDR\S*/gi, '').trim()
+  if (ram) parts.push(`RAM ${ram}`)
+  const cam = spec(specs, 'Kamera Utama', 'Konfigurasi')?.match(/^\d+(?:\.\d+)?\s?MP/i)?.[0]
+  if (cam) parts.push(`kamera utama ${cam.replace(/\s/g, '')}`)
+  const batt = spec(specs, 'Baterai', 'Kapasitas')
+  if (batt) parts.push(`baterai ${batt}`)
+  if (!parts.length) return null
+  let s = parts.join(', ') + '.'
+  const rel = spec(specs, 'Identitas', 'Tahun Rilis')?.match(/^(\d{4}),\s*([A-Za-z]+)/)
+  if (rel) s += ` Rilis ${rel[2]} ${rel[1]}.`
+  return s.charAt(0).toUpperCase() + s.slice(1)
+}
+
+/** Imported gadgets carry a stock line ("Smartphone Xiaomi Xiaomi Redmi Watch 6."). */
+export function hasRealDescription(description: string | null | undefined): description is string {
+  return !!description && description.trim().length >= 70
+}
+
+/** Visible intro under the gadget name. */
+export function gadgetDek(g: { description: string | null; specs: unknown }): string | null {
+  return hasRealDescription(g.description) ? g.description : specSummary(g.specs)
+}
+
+/** Meta description for the gadget page. */
+export function gadgetMetaDescription(g: {
+  brand: string
+  name: string
+  description: string | null
+  specs: unknown
+}): string {
+  const full = gadgetFullName(g.brand, g.name)
+  if (hasRealDescription(g.description)) return g.description
+  const sum = specSummary(g.specs)
+  return sum
+    ? `Spesifikasi lengkap ${full}: ${sum.charAt(0).toLowerCase()}${sum.slice(1)}`
+    : `Spesifikasi lengkap ${full}: layar, chipset, kamera, baterai, dan konektivitas.`
+}

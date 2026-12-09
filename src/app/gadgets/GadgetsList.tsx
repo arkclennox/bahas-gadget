@@ -30,7 +30,7 @@ export default function GadgetsList({
   return (
     <div className="container" style={{ paddingTop: 24, paddingBottom: 40 }}>
       <div className="section-bar">
-        <h2>Katalog Gadget</h2>
+        <h1>Katalog Gadget</h1>
         <span className="meta">{total} gadget</span>
       </div>
 

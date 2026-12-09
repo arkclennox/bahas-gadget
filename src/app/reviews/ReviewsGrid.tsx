@@ -15,7 +15,7 @@ export default function ReviewsGrid({ gadgets }: { gadgets: Gadget[] }) {
   return (
     <div className="container" style={{ paddingTop: 24, paddingBottom: 40 }}>
       <div className="section-bar">
-        <h2>Reviews</h2>
+        <h1>Review Gadget</h1>
         <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
           <span className="meta">Urutkan</span>
           <select

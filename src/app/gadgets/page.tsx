@@ -8,6 +8,7 @@ import GadgetsList from './GadgetsList'
 import GadgetsView from './GadgetsView'
 
 export const metadata: Metadata = {
+  description: 'Katalog spesifikasi smartphone dan tablet terbaru dari Samsung, Xiaomi, Apple, OPPO, vivo, dan merek lain. Filter berdasarkan merek dan kategori.',
   title: 'Katalog Gadget',
   alternates: { canonical: '/gadgets' },
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 
 // The page itself is a client component, so its metadata lives here.
 export const metadata: Metadata = {
+  description: 'Berlangganan newsletter Bahas Gadget: rangkuman review dan berita smartphone pilihan, dikirim ke email Anda.',
   title: 'Berlangganan',
   alternates: { canonical: '/berlangganan' },
 }

@@ -26,7 +26,7 @@ export default function ArticlesList({
   return (
     <div className="container" style={{ paddingTop: 24, paddingBottom: 40 }}>
       <div className="section-bar">
-        <h2>Berita & Artikel</h2>
+        <h1>Berita & Artikel</h1>
         <span className="meta">{total} artikel</span>
       </div>
 

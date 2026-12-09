@@ -6,6 +6,7 @@ import Footer from '@/components/Footer'
 import CompareClient from './CompareClient'
 
 export const metadata: Metadata = {
+  description: 'Bandingkan spesifikasi dua smartphone atau tablet berdampingan: layar, chipset, RAM, kamera, dan baterai.',
   title: 'Bandingkan Gadget',
   alternates: { canonical: '/compare' },
 }

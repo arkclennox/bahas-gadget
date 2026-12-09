@@ -9,6 +9,7 @@ import Footer from '@/components/Footer'
 import ArticleBody from './ArticleBody'
 import { format } from 'date-fns'
 import { id } from 'date-fns/locale'
+import { JsonLd, breadcrumbLd, organizationLd, abs, SITE_NAME } from '@/lib/jsonld'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -51,9 +52,23 @@ export default async function ArticleDetailPage({ params }: Props) {
   })
 
   const publishedDate = article.publishedAt ?? article.createdAt
+  const articleLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.title,
+    description: article.excerpt ?? undefined,
+    image: article.coverImage ? [abs(article.coverImage)] : undefined,
+    datePublished: publishedDate.toISOString(),
+    dateModified: article.updatedAt.toISOString(),
+    mainEntityOfPage: abs(`/articles/${article.slug}`),
+    author: { '@type': 'Organization', name: SITE_NAME, url: abs('/') },
+    publisher: organizationLd,
+  }
 
   return (
     <>
+      <JsonLd data={articleLd} />
+      <JsonLd data={breadcrumbLd([{ name: 'Beranda', path: '/' }, { name: 'Artikel', path: '/articles' }, { name: article.title }])} />
       <TopRail />
       <Navbar />
 
