@@ -41,14 +41,10 @@ export const metadata: Metadata = {
     siteName: 'Bahas Gadget',
     locale: 'id_ID',
     type: 'website',
-    url: 'https://bahasgadget.com',
   },
   twitter: {
     card: 'summary_large_image',
     site: '@bahasgadget',
-  },
-  alternates: {
-    canonical: 'https://bahasgadget.com',
   },
 }
 

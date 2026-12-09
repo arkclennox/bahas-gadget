@@ -4,7 +4,8 @@ import TopRail from '@/components/TopRail'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Ketentuan Layanan — Bahas/Gadget',
+  title: 'Ketentuan Layanan',
+  alternates: { canonical: '/ketentuan-layanan' },
 }
 
 const sections = [

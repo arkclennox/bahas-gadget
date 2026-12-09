@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { prisma } from '@/lib/prisma'
 import GadgetForm from '../../GadgetForm'
+import { gadgetFullName } from '@/lib/gadget-name'
 
 type Props = { params: Promise<{ id: string }> }
 
@@ -19,7 +20,7 @@ export default async function EditGadgetPage({ params }: Props) {
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 28, letterSpacing: '-0.02em', margin: 0 }}>
           Edit Gadget
         </h1>
-        <div className="mono xsmall mute" style={{ marginTop: 4 }}>{gadget.brand} {gadget.name}</div>
+        <div className="mono xsmall mute" style={{ marginTop: 4 }}>{gadgetFullName(gadget.brand, gadget.name)}</div>
       </div>
       <GadgetForm initialData={{
         id: gadget.id,

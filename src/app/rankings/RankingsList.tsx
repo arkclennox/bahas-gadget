@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import type { GadgetSummary } from '@/lib/public-shared'
+import { gadgetFullName } from '@/lib/gadget-name'
 
 /** Ranking for one category. Shared by the static HTML and the browser view. */
 export default function RankingsList({
@@ -98,7 +99,7 @@ export default function RankingsList({
                             <circle cx="40" cy="128" r="2.5" />
                           </svg>
                         </div>
-                        <div className="ph-label">{gadget.brand.toUpperCase()} {gadget.name.toUpperCase()}</div>
+                        <div className="ph-label">{gadgetFullName(gadget.brand, gadget.name).toUpperCase()}</div>
                       </div>
                     )}
                   </div>

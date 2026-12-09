@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import Navbar from '@/components/Navbar'
 import TopRail from '@/components/TopRail'
@@ -5,6 +6,11 @@ import Footer from '@/components/Footer'
 import { getGadgetSummaries } from '@/lib/public-data'
 import GadgetsList from './GadgetsList'
 import GadgetsView from './GadgetsView'
+
+export const metadata: Metadata = {
+  title: 'Katalog Gadget',
+  alternates: { canonical: '/gadgets' },
+}
 
 export default async function GadgetsPage() {
   const gadgets = await getGadgetSummaries()

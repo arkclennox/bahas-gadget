@@ -4,6 +4,7 @@ import { format } from 'date-fns'
 import { id } from 'date-fns/locale'
 import SearchInput from './SearchInput'
 import { containsInsensitive, type ArticleSummary, type GadgetSummary } from '@/lib/public-shared'
+import { gadgetFullName } from '@/lib/gadget-name'
 
 /** Search results for one query. Shared by the static HTML and the browser view. */
 export default function CariResults({
@@ -75,7 +76,7 @@ export default function CariResults({
                   )}
                 </div>
                 {g.category && <span className="card-kicker" style={{ marginTop: 10, display: 'inline-block' }}>{g.category}</span>}
-                <h3 className="headline" style={{ fontSize: 16, margin: '6px 0 4px' }}>{g.brand} {g.name}</h3>
+                <h3 className="headline" style={{ fontSize: 16, margin: '6px 0 4px' }}>{gadgetFullName(g.brand, g.name)}</h3>
                 {g.rating && <div className="byline">{g.rating}/10</div>}
               </Link>
             ))}

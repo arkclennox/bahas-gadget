@@ -3,6 +3,7 @@ import { useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import type { Gadget } from '@prisma/client'
+import { gadgetFullName } from '@/lib/gadget-name'
 
 export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
   const [slots, setSlots] = useState<(string | null)[]>([null, null, null])
@@ -45,7 +46,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
                     <div>
                       <div className="mono xsmall uppercase mute">Slot {i + 1}</div>
                       <div className="headline" style={{ fontSize: 22, marginTop: 4 }}>
-                        {gadget.brand} {gadget.name}
+                        {gadgetFullName(gadget.brand, gadget.name)}
                       </div>
                     </div>
                     <button
@@ -70,7 +71,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
                             <circle cx="40" cy="128" r="2.5" />
                           </svg>
                         </div>
-                        <div className="ph-label">{gadget.brand.toUpperCase()} {gadget.name.toUpperCase()}</div>
+                        <div className="ph-label">{gadgetFullName(gadget.brand, gadget.name).toUpperCase()}</div>
                       </div>
                     )}
                   </div>
@@ -118,7 +119,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
                                 fontFamily: 'var(--font-body)', fontSize: 14, textAlign: 'left',
                               }}
                             >
-                              <span>{g.brand} {g.name}</span>
+                              <span>{gadgetFullName(g.brand, g.name)}</span>
                               {g.rating != null && (
                                 <span className="mono" style={{ fontSize: 12, color: 'var(--ink-mute)' }}>
                                   {g.rating.toFixed(1)}/10
@@ -151,7 +152,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
               <div className="k">Kategori</div>
               {filledGadgets.map(g => (
                 <div key={g.id} className="v mono xsmall uppercase" style={{ color: 'var(--accent)' }}>
-                  {g.brand} {g.name}
+                  {gadgetFullName(g.brand, g.name)}
                 </div>
               ))}
             </div>
@@ -192,7 +193,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
                   <div className="k">Spek</div>
                   {filledGadgets.map(g => (
                     <div key={g.id} className="v mono xsmall uppercase" style={{ color: 'var(--accent)' }}>
-                      {g.brand} {g.name}
+                      {gadgetFullName(g.brand, g.name)}
                     </div>
                   ))}
                 </div>
