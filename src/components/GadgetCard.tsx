@@ -29,7 +29,7 @@ export default function GadgetCard({ gadget }: { gadget: Gadget }) {
 
       {gadget.coverImage ? (
         <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
-          <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'cover' }} sizes="(max-width: 900px) 100vw, 25vw" />
+          <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'contain' }} sizes="(max-width: 900px) 100vw, 25vw" />
         </div>
       ) : (
         <div className="ph ph-phone" style={{ aspectRatio: '3/4' }}>

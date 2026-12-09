@@ -87,7 +87,7 @@ export default function RankingsList({
                     <span className={`rank-num${i === 0 ? ' accent' : ''}`} style={{ fontSize: 48 }}>№&nbsp;{i + 1}</span>
                     {gadget.coverImage ? (
                       <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)', marginTop: 12 }}>
-                        <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'cover' }} sizes="160px" />
+                        <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'contain' }} sizes="160px" />
                       </div>
                     ) : (
                       <div className="ph ph-phone" style={{ aspectRatio: '3/4', marginTop: 12 }}>

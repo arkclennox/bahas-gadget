@@ -1,0 +1,1210 @@
+{
+ "google-pixel-9-pro-xl": {
+  "specs": {},
+  "image": {
+   "url": "https://lh3.googleusercontent.com/-U0NNwLt18nl_YVmKkzWyG-zFp16lwfHo9WXz4E4nrIrRm0J6Np8TUj6bhRWYToPfD01WGnSo6-cKCh4UVQOlOvLjVNlt3bvTcM=s0",
+   "page": "https://store.google.com/us/config/refurbished_pixel_9_pro?hl=en-US"
+  }
+ },
+ "xiaomi-15-ultra": {
+  "specs": {},
+  "image": {
+   "url": "https://i02.appmifile.com/492_operatorx_operatorx_opx/02/03/2025/5667c36c15d47b90d0faa7ac23c9f276.png",
+   "page": "https://www.mi.com/global/product/xiaomi-15-ultra/specs/"
+  }
+ },
+ "oppo-find-x8-pro": {
+  "specs": {},
+  "image": {
+   "url": "https://opsg-imgcdn-sg.heytapimg.com/epb/202506/12/2MCA79nHoCYYZVUs.jpg",
+   "page": "https://www.oppo.com/my/product/oppo-find-x8-pro.P.P1000738"
+  }
+ },
+ "vivo-x200-pro": {
+  "specs": {},
+  "image": {
+   "url": "https://exstatic-in.vivo.com/Oz84QB3Wo0uns8j1/in/1761549510989/f3c2c23a2cd2a5ca6a45bcacf53eab92.png",
+   "page": "https://shop.vivo.com/in/product/10298"
+  }
+ },
+ "samsung-galaxy-a57": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a57_5g-14379.php",
+   "Kamera Depan.Fitur": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqxid/",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a57_5g-14379.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a576bzaqxid/gallery/id-galaxy-a57-5g-sm-a576-sm-a576bzaqxid-551656216?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a57-5g-awesome-gray-128gb-sm-a576bzaqxid/"
+  }
+ },
+ "samsung-samsung-galaxy-a37": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a37_5g-14378.php",
+   "Kamera Depan.Fitur": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasxid/",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a37_5g-14378.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a376bzasxid/gallery/id-galaxy-a37-5g-sm-a376-sm-a376bzasxid-551656974?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376bzasxid/"
+  }
+ },
+ "samsung-samsung-galaxy-m17e": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_m17e_5g-14534.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_m17e_5g-14534.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m076blbbins/gallery/in-galaxy-m17e-5g-sm-m076-583484-sm-m076blbbins-551465200",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17e-5g-blitz-blue-128gb-sm-m076blbbins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-s26-ultra": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_s26_ultra_5g-14320.php",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s26-ultra-black-256gb-sm-s948bzkbxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/s2602/gallery/id-galaxy-s26-ultra-s948-sm-s948bzkbxid-550792205?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s26-ultra-black-256gb-sm-s948bzkbxid/"
+  }
+ },
+ "samsung-samsung-galaxy-s26": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_s26_5g-14456.php",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s26-black-256gb-sm-s942bzkcxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/s2602/gallery/id-galaxy-s26-s942-sm-s942bzkcxid-550883509?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s26-black-256gb-sm-s942bzkcxid/"
+  }
+ },
+ "samsung-samsung-galaxy-f70e": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_f70e_5g-14459.php",
+   "Kamera Depan.Fitur": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70e-5g-limelight-green-128gb-sm-e076blgains/",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_f70e_5g-14459.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e076blgains/gallery/in-galaxy-f70e-5g-sm-e076-sm-e076blgains-551046077",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70e-5g-limelight-green-128gb-sm-e076blgains/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-a07": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a07_5g-14409.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a07_5g-14409.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a076bzkcxid/gallery/id-galaxy-a07-5g-sm-a076-sm-a076bzkcxid-550763336?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a07-5g-black-128gb-sm-a076bzkcxid/"
+  }
+ },
+ "samsung-samsung-galaxy-z-trifold": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.samsungmobilepress.com/media-assets/galaxy-z-trifold?tab=specs",
+   "Baterai.Pengisian Nirkabel": "https://www.samsungmobilepress.com/media-assets/galaxy-z-trifold?tab=specs",
+   "Konektivitas.Inframerah": "https://www.samsungmobilepress.com/media-assets/galaxy-z-trifold?tab=specs"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/us/sm-f968uzkaxaa/gallery/us-galaxy-z-trifold-f968-sm-f968uzkaxaa-551140992?$ORIGIN_PNG$",
+   "page": "https://www.samsung.com/us/smartphones/galaxy-z-trifold/buy/galaxy-z-trifold-512gb-unlocked-sku-sm-f968uzkaxaa/"
+  }
+ },
+ "samsung-samsung-galaxy-m17": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_m17_5g-14221.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_m17_5g-14221.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m176bzsains/gallery/in-galaxy-m17-5g-sm-m176-sm-m176bzsains-549649648",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17-5g-moonlight-silver-128gb-sm-m176bzsains/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-f07": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_f07-14205.php",
+   "Jaringan.Band 5G": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f07-green-64gb-sm-e075fzgdins/",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_f07-14205.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e075fzgdins/gallery/in-galaxy-f07-sm-f075-sm-e075fzgdins-549296801",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f07-green-64gb-sm-e075fzgdins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-m07": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_m07-14100.php",
+   "Jaringan.Band 5G": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m07-black-64gb-sm-m075fzkdins/",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_m07-14100.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m075fzkdins/gallery/in-galaxy-m07-sm-m075-sm-m075fzkdins-549303466",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m07-black-64gb-sm-m075fzkdins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-a17-4g": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a17-14157.php",
+   "Jaringan.Band 5G": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzknxid/",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a17-14157.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a175fzknxid/gallery/id-galaxy-a17-sm-a175-565690-sm-a175fzknxid-553275664?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a17-black-128gb-sm-a175fzknxid/"
+  }
+ },
+ "samsung-samsung-galaxy-tab-a11": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_tab_a11-14141.php",
+   "Jaringan.Band 5G": "https://www.samsung.com/id/tablets/galaxy-tab-a/galaxy-tab-a11-gray-64gb-sm-x135gzaaxid/",
+   "Identitas.Bahan": "https://www.notebookcheck.net/Samsung-could-have-put-more-effort-into-this-update-Samsung-Galaxy-Tab-A11-tablet-review.1137482.0.html",
+   "Kamera Depan.Fitur": null,
+   "Kamera Utama.Fitur": "https://www.samsung.com/id/tablets/galaxy-tab-a/galaxy-tab-a11-gray-64gb-sm-x135gzaaxid/",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/tablets/galaxy-tab-a/galaxy-tab-a11-gray-64gb-sm-x135gzaaxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-x135gzaaxid/gallery/id-galaxy-tab-a11-sm-x130-sm-x135gzaaxid-549651257?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/tablets/galaxy-tab-a/galaxy-tab-a11-gray-64gb-sm-x135gzaaxid/"
+  }
+ },
+ "samsung-samsung-galaxy-f17": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_f17_5g-14107.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_f17_5g-14107.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e176bzkains/gallery/in-galaxy-f17-sm-f176-sm-e176bzkains-549222428",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f17-5g-black-128gb-sm-e176bzkains/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-s25-fe": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s25-fe-jetblack-256gb-sm-s731bzkcxid/",
+   "Kamera Depan.Fitur": "https://www.gsmarena.com/samsung_galaxy_s25_fe_5g-14042.php",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s25-fe-jetblack-256gb-sm-s731bzkcxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-s731bzkcxid/gallery/id-galaxy-s25-fe-sm-s731-sm-s731bzkcxid-549079799?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s25-fe-jetblack-256gb-sm-s731bzkcxid/"
+  }
+ },
+ "samsung-samsung-galaxy-tab-s11-ultra": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-features-of-the-galaxy-tab-s11-ultra-and-tab-s11/",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s11-ultra-gray-256gb-sm-x936bzaaxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-x936bzaaxid/gallery/id-galaxy-tab-s11-ultra-sm-x930-sm-x936bzaaxid-549157430?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s11-ultra-gray-256gb-sm-x936bzaaxid/"
+  }
+ },
+ "samsung-samsung-galaxy-tab-s11": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.samsung.com/uk/support/mobile-devices/what-are-the-features-of-the-galaxy-tab-s11-ultra-and-tab-s11/",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s11-gray-256gb-sm-x736bzaexid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-x736bzaexid/gallery/id-galaxy-tab-s11-sm-x730-565322-sm-x736bzaexid-549157346?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s11-gray-256gb-sm-x736bzaexid/"
+  }
+ },
+ "samsung-samsung-galaxy-tab-s10-lite": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_tab_s10_lite_5g-14059.php",
+   "Kamera Depan.Fitur": null,
+   "Kamera Utama.Fitur": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s10-lite-gray-128gb-sm-x406bzaaxid/",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s10-lite-gray-128gb-sm-x406bzaaxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-x406bzaaxid/gallery/id-galaxy-tab-s10-lite-sm-x406-564808-sm-x406bzaaxid-549277772?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s10-lite-gray-128gb-sm-x406bzaaxid/"
+  }
+ },
+ "samsung-samsung-galaxy-a07-4g": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a07-14066.php",
+   "Jaringan.Band 5G": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a07-black-128gb-sm-a075fzkgxid/",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a07-14066.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a075fzkgxid/gallery/id-galaxy-a07-sm-a075-sm-a075fzkgxid-548603157?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a07-black-128gb-sm-a075fzkgxid/"
+  }
+ },
+ "samsung-samsung-galaxy-a17": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a17_5g-14041.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a17_5g-14041.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a176bzkjxid/gallery/id-galaxy-a17-5g-sm-a176-561058-sm-a176bzkjxid-550004115?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkjxid/"
+  }
+ },
+ "samsung-samsung-galaxy-f36": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_f36_5g-14009.php",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_f36_5g-14009.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e366bzkdins/gallery/in-galaxy-f36-5g-sm-e366bzkdins-548272847",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f36-5g-black-128gb-sm-e366bzkdins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-z-fold7": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.techradar.com/phones/samsung-galaxy-phones/samsung-galaxy-z-fold-7-specs",
+   "Konektivitas.Inframerah": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold7?tab=specs"
+  },
+  "image": {
+   "url": "https://images.samsung.com/id/smartphones/galaxy-z-fold7/buy/product_color_silverShadow_PC.png",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-z-fold7/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-z-flip7": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.samsung.com/ph/mobile/mobile-phone-buying-guide/samsung-galaxy-z-flip7-vs-z-flip6/",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/smartphones/galaxy-z/galaxy-z-flip7-jetblack-256gb-sm-f766bzkaxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/f2507/gallery/id-galaxy-zflip7-f766-sm-f766bzkaxid-547544044?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-z/galaxy-z-flip7-jetblack-256gb-sm-f766bzkaxid/"
+  }
+ },
+ "samsung-samsung-galaxy-z-flip7-fe": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_z_flip7_fe_5g-13844.php",
+   "Konektivitas.Inframerah": "https://www.samsung.com/ie/business/smartphones/galaxy-z/galaxy-z-flip7-fe-black-128gb-sm-f761bzkgeub/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/ie/f2507/gallery/ie-galaxy-z-flip7-fe-f761-sm-f761bzkgeub-547717477?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/ie/business/smartphones/galaxy-z/galaxy-z-flip7-fe-black-128gb-sm-f761bzkgeub/"
+  }
+ },
+ "samsung-samsung-galaxy-a06-5g": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a06_5g-13662.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a06_5g-13662.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a066bzkhxid/gallery/id-galaxy-a06-5g-sm-a066-sm-a066bzkhxid-545273530?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a06-5g-black-128gb-sm-a066bzkhxid/"
+  }
+ },
+ "samsung-samsung-galaxy-f06-5g": {
+  "specs": {
+   "Layar.Refresh Rate": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f06-dark-violet-128gb-sm-e066bzvgins/",
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_f06_5g-13663.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_f06_5g-13663.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e066bzbgins/gallery/in-galaxy-f06-5g-4-gb-memory-sm-e066bzbgins-545126997?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f06-blue-128gb-sm-e066bzbgins/"
+  }
+ },
+ "samsung-samsung-galaxy-s25-ultra": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s25-ultra-titanium-gray-256gb-sm-s938bztbxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/2501/gallery/id-galaxy-s25-s938-sm-s938bztbxid-544701903?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-s/galaxy-s25-ultra-titanium-gray-256gb-sm-s938bztbxid/"
+  }
+ },
+ "samsung-samsung-galaxy-s25": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_s25-13610.php",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_s25-13610.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/2501/gallery/id-galaxy-s25-s931-sm-s931bzscxid-544655719",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-s25/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-z-fold-special": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.samsung.com/sec/2024-unpacked/galaxy-z-fold6-se-f958-1/SM-F958NZKAKOO/",
+   "Baterai.Pengisian Nirkabel": "https://www.sammobile.com/samsung/galaxy-z-fold-special-edition/",
+   "Konektivitas.Inframerah": "https://www.samsung.com/sec/2024-unpacked/galaxy-z-fold6-se-f958-1/SM-F958NZKAKOO/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/kdp/goods/2024/10/21/94ba8eda-c067-4055-a338-2181ee9a4bed.png",
+   "page": "https://www.samsung.com/sec/2024-unpacked/galaxy-z-fold6-se-f958-1/SM-F958NZKAKOO/"
+  }
+ },
+ "samsung-samsung-galaxy-watch8-classic": {
+  "specs": {
+   "Layar.Refresh Rate": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Jaringan.Band 5G": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Kamera Depan.Fitur": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Kamera Depan.Video": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Kamera Depan.Resolusi": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Kamera Utama.Fitur": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Kamera Utama.Video": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Kamera Utama.Konfigurasi": "https://www.gsmarena.com/samsung_galaxy_watch8_classic-13998.php",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/watches/galaxy-watch/galaxy-watch8-classic-46mm-black-bluetooth-sm-l500nzkaxse/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/f2507/gallery/id-galaxy-watch8-classic-l500-sm-l500nzkaxse-547649782?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/watches/galaxy-watch/galaxy-watch8-classic-46mm-black-bluetooth-sm-l500nzkaxse/"
+  }
+ },
+ "samsung-samsung-galaxy-watch8": {
+  "specs": {
+   "Layar.Refresh Rate": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Jaringan.Band 5G": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Kamera Depan.Fitur": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Kamera Depan.Video": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Kamera Depan.Resolusi": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Kamera Utama.Fitur": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Kamera Utama.Video": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Kamera Utama.Konfigurasi": "https://www.gsmarena.com/samsung_galaxy_watch8-13997.php",
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/watches/galaxy-watch/galaxy-watch8-44mm-graphite-bluetooth-sm-l330ndaaxse/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/f2507/gallery/id-galaxy-watch8-l330-sm-l330ndaaxse-547647553?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/watches/galaxy-watch/galaxy-watch8-44mm-graphite-bluetooth-sm-l330ndaaxse/"
+  }
+ },
+ "samsung-samsung-galaxy-m36": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_m36_5g-13967.php",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_m36_5g-13967.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m366bzkbins/gallery/in-galaxy-m36-5g-6gb-memory-sm-m366bzkbins-547799904",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m36-5g-velvet-black-128gb-sm-m366bzkbins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-s25-edge": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://news.samsung.com/global/meet-the-samsung-galaxy-s25-edge-an-engineering-marvel-of-new-slim-hardware-innovation",
+   "Kamera Depan.Fitur": "https://www.gsmarena.com/samsung_galaxy_s25_edge-13506.php",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_s25_edge-13506.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/at/ps_2504/gallery/at-galaxy-s25-s937-sm-s937bzsdeue-546081679",
+   "page": "https://www.samsung.com/at/smartphones/galaxy-s/galaxy-s25-edge-titanium-silver-256gb-sm-s937bzsdeue/"
+  }
+ },
+ "samsung-samsung-galaxy-f56": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_f56_5g-13855.php",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_f56_5g-13855.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e566bzgains/gallery/in-galaxy-f56-5g-8-gb-memory--sm-e566bzgains-546883968",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f56-5g-green-128gb-sm-e566bzgains/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-m56": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_m56_5g-13801.php",
+   "Kamera Depan.Fitur": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m-black-128gb-sm-m566bzkains/",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_m56_5g-13801.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m566bzkains/gallery/in-galaxy-m56-5g-8-gb-memory-sm-m566bzkains-546205650",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m-black-128gb-sm-m566bzkains/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-xcover7-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://news.samsung.com/global/samsung-introduces-galaxy-xcover7-pro-and-galaxy-tab-active5-pro-ruggedized-devices-for-frontline-excellence",
+   "Identitas.Bahan": null,
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.samsung.com/uk/smartphones/others/galaxy-xcover7-pro-black-128gb-sm-g766bzkdeeb/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/sm-g766bzkdeeb/gallery/uk-galaxy-xcover7-pro-sm-g766-sm-g766bzkdeeb-546900394?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/uk/smartphones/others/galaxy-xcover7-pro-black-128gb-sm-g766bzkdeeb/"
+  }
+ },
+ "samsung-samsung-galaxy-tab-active5-pro": {
+  "specs": {
+   "Baterai.Pengisian Kabel": "https://www.samsung.com/uk/business/tablets/galaxy-tab-active/galaxy-tab-active5-pro-green-256gb-sm-x356bzgeeeb/",
+   "Baterai.Pengisian Nirkabel": "https://news.samsung.com/global/samsung-introduces-galaxy-xcover7-pro-and-galaxy-tab-active5-pro-ruggedized-devices-for-frontline-excellence",
+   "Identitas.Bahan": null,
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.samsung.com/uk/business/tablets/galaxy-tab-active/galaxy-tab-active5-pro-green-256gb-sm-x356bzgeeeb/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/uk/sm-x356bzgeeeb/gallery/uk-galaxy-tab-active5-pro-sm-x356-sm-x356bzgeeeb-546439826?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/uk/business/tablets/galaxy-tab-active/galaxy-tab-active5-pro-green-256gb-sm-x356bzgeeeb/"
+  }
+ },
+ "samsung-samsung-galaxy-tab-s10-fe": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_tab_s10_fe-13761.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s10-fe-gray-128gb-sm-x526bzaaxid/"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-x526bzaaxid/gallery/id-galaxy-tab-s10-fe-sm-x526-545991-sm-x526bzaaxid-546089191?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/tablets/galaxy-tab-s/galaxy-tab-s10-fe-gray-128gb-sm-x526bzaaxid/"
+  }
+ },
+ "samsung-samsung-galaxy-f16": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_f16-13721.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_f16-13721.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e166pzkdins/gallery/in-galaxy-f16-5g-4-gb-memory-sm-e166pzkdins-545246955",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f16-black-128gb-sm-e166pzkdins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-a56": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a56-13603.php",
+   "Kamera Depan.Fitur": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566bzksxid/",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a56-13603.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a566bzksxid/gallery/id-galaxy-a56-5g-sm-a566-sm-a566bzksxid-545367670?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566bzksxid/"
+  }
+ },
+ "samsung-samsung-galaxy-a36": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php",
+   "Kamera Depan.Fitur": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-128gb-sm-a366bzksxid/",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a36-13497.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a366bzksxid/gallery/id-galaxy-a36-5g-sm-a366-sm-a366bzksxid-545346211?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-128gb-sm-a366bzksxid/"
+  }
+ },
+ "samsung-samsung-galaxy-a26": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a26-13679.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a26-13679.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a266bzkgxid/gallery/id-galaxy-a26-5g-sm-a266-542801-sm-a266bzkgxid-548109820?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a26-5g-black-128gb-sm-a266bzkgxid/"
+  }
+ },
+ "samsung-samsung-galaxy-m16": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_m16-13680.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_m16-13680.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m166pzkdins/gallery/in-galaxy-m16-5g-sm-m166-sm-m166pzkdins-545229076",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m16-5g-black-128gb-sm-m166pzkdins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-m06": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_m06-13681.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_m06-13681.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m066bzkdins/gallery/in-galaxy-m-sm-m066bzkdins-sm-m---bzkgins-546963795",
+   "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m06-5g-blazing-black-64gb-sm-m066bzkdins/buy/"
+  }
+ },
+ "samsung-samsung-galaxy-a16": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a16-13383.php",
+   "Jaringan.Band 5G": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a16-black-128gb-sm-a165fzkhxid/",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a16-13383.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a165fzkhxid/gallery/id-galaxy-a16-sm-a165-sm-a165fzkhxid-544306716?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a16-black-128gb-sm-a165fzkhxid/"
+  }
+ },
+ "samsung-samsung-galaxy-a16-5g": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php"
+  },
+  "image": {
+   "url": "https://images.samsung.com/is/image/samsung/p6pim/id/sm-a166pzkhxid/gallery/id-galaxy-a16-5g-sm-a166-527071-sm-a166pzkhxid-545517337?$1300_1038_PNG$",
+   "page": "https://www.samsung.com/id/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166pzkhxid/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-k90-max": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.gsmarena.com/xiaomi_redmi_k90_max_5g-14618.php",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-k90-max/specs",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.mi.com/prod/redmi-k90-max/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1776654147.40591653.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=23969"
+  }
+ },
+ "xiaomi-xiaomi-redmi-k-pad-2": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-kpad2/specs",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.notebookcheck.net/A-new-compact-flagship-tablet-from-Xiaomi-is-set-to-launch-soon.1260376.0.html",
+   "Jaringan.Band 5G": "https://www.mi.com/prod/redmi-kpad2/specs",
+   "Jaringan.Band 4G LTE": "https://www.mi.com/prod/redmi-kpad2/specs",
+   "Identitas.Bahan": "https://www.mi.com/prod/redmi-kpad2"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1776685501.20184588.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=23974"
+  }
+ },
+ "xiaomi-xiaomi-redmi-turbo-5-max": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/prod/redmi-turbo-5-max",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-turbo-5-max/specs",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.mi.com/prod/redmi-turbo-5-max/specs",
+   "Kamera Depan.Fitur": "https://www.mi.com/prod/redmi-turbo-5-max/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1769601101.44271306.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=22527"
+  }
+ },
+ "xiaomi-xiaomi-redmi-turbo-5": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/prod/redmi-turbo-5",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-turbo-5/specs",
+   "Lainnya.SAR": null,
+   "Kamera Depan.Fitur": "https://www.mi.com/prod/redmi-turbo-5/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1769600987.22741151.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=22526"
+  }
+ },
+ "xiaomi-xiaomi-redmi-k90": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-k90/specs",
+   "Lainnya.SAR": null,
+   "Kamera Depan.Fitur": "https://www.mi.com/prod/redmi-k90/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1761031702.15714883.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=22172"
+  }
+ },
+ "xiaomi-xiaomi-pad-8": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/global/support/faq/details/KA-667473/",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/support/faq/details/KA-667473/",
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/xiaomi-pad-8/specs/",
+   "Jaringan.Band 4G LTE": "https://www.mi.com/global/product/xiaomi-pad-8/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/308_operatorx_operatorx_opx/24/02/2026/41a1ac56a805cdbe4e74b33f6e4dca8f.png",
+   "page": "https://www.mi.com/global/product/xiaomi-pad-8/specs/"
+  }
+ },
+ "xiaomi-xiaomi-15t-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/xiaomi-15t-pro/specs/"
+  },
+  "image": {
+   "url": "https://i05.appmifile.com/27_item_uk/11/09/2025/efef7e70eb5327a5103fcf6277d9ae14.png",
+   "page": "https://www.mi.com/uk/product/xiaomi-15t-pro/buy/"
+  }
+ },
+ "xiaomi-xiaomi-15t": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/xiaomi-15t/specs/"
+  },
+  "image": {
+   "url": "https://i05.appmifile.com/853_item_uk/11/09/2025/f6e21560c731eeb9e9eccca6320cbe1e.png",
+   "page": "https://www.mi.com/uk/product/xiaomi-15t/buy/"
+  }
+ },
+ "xiaomi-xiaomi-poco-c81": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/xiaomi_poco_c81-14626.php",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Jaringan.Band 5G": "https://www.gsmarena.com/xiaomi_poco_c81-14626.php",
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/xiaomi_poco_c81-14626.php"
+  },
+  "image": null
+ },
+ "xiaomi-xiaomi-redmi-pad-2-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-pad-2-pro/specs/",
+   "Lainnya.SAR": "https://www.congstar.de/fileadmin/files_congstar/documents/Sicherheitsdatenblaetter/Sicherheitsdatenblatt_xiaomi-redmi-pad-2-pro-5g.pdf",
+   "Kamera Depan.Fitur": "https://www.mi.com/prod/redmi-pad-2-pro/specs",
+   "Konektivitas.Inframerah": "https://www.mi.com/global/product/redmi-pad-2-pro/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/709_operatorx_operatorx_xm/23/09/2025/03e07b0722a5a9c435069c0c68fe0a9d.png",
+   "page": "https://www.mi.com/global/product/redmi-pad-2-pro/"
+  }
+ },
+ "xiaomi-xiaomi-pad-mini": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/global/support/faq/details/KA-607905/",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/support/faq/details/KA-607905/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure",
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/xiaomi-pad-mini/specs/",
+   "Jaringan.Band 4G LTE": "https://www.mi.com/global/product/xiaomi-pad-mini/specs/",
+   "Identitas.Bahan": "https://www.mi.com/global/support/faq/details/KA-607905/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/70_operatorx_operatorx_opx/25/09/2025/91d1516ce6c4fcc7aad7274d0fd1ca36.png",
+   "page": "https://www.mi.com/global/product/xiaomi-pad-mini/specs/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-15c": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-15c-5g/specs/",
+   "Identitas.Bahan": "https://www.notebookcheck.net/Up-to-speed-with-5G-Xiaomi-Redmi-15C-5G-keeps-the-classic-headphone-jack.1126350.0.html",
+   "Konektivitas.Inframerah": "https://www.mi.com/global/product/redmi-15c-5g/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/156_operatorx_operatorx_opx/15/09/2025/6f05aa362086f6b2a81c7d3e0c97237d.png",
+   "page": "https://www.mi.com/global/product/redmi-15c-5g/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-c81x": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/xiaomi_poco_c81x-14627.php",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Jaringan.Band 5G": "https://www.gsmarena.com/xiaomi_poco_c81x-14627.php",
+   "Identitas.Bahan": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/xiaomi_poco_c81x-14627.php"
+  },
+  "image": null
+ },
+ "xiaomi-xiaomi-redmi-a7-pro": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/in/product/redmi-a7-pro-5g/specs/",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Identitas.Bahan": "https://gadgets.beebom.com/mobile/redmi-a7-pro-5g",
+   "Konektivitas.Inframerah": "https://www.mi.com/in/product/redmi-a7-pro-5g/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a7-pro-5g/pc/specs-header-phone.webp",
+   "page": "https://www.mi.com/in/product/redmi-a7-pro-5g/specs/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-a7": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/in/product/redmi-a7/specs/",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.gsmarena.com/xiaomi_redmi_a7-14623.php",
+   "Jaringan.Band 5G": "https://www.mi.com/in/product/redmi-a7/specs/",
+   "Identitas.Bahan": "https://gadgets.beebom.com/mobile/redmi-a7",
+   "Konektivitas.Inframerah": "https://www.mi.com/in/product/redmi-a7/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/mi-com-product/fly-birds/redmi-a7/pc/43cea32e02674acebc5574fdbf5491ea.png",
+   "page": "https://www.mi.com/in/product/redmi-a7/"
+  }
+ },
+ "xiaomi-xiaomi-poco-m8s": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/es/support/faq/details/KA-1070034/",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/es/support/faq/details/KA-1070034/",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.gsmarena.com/xiaomi_poco_m8s_5g-14615.php"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/591_operatorx_operatorx_xm/20/04/2026/e2067834c308a9f1bc13041fc8add3aa.png",
+   "page": "https://www.mi.com/global/product/poco-m8s-5g/specs/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-r70m": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-r70m-5g/specs",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.ithome.com/0/938/230.htm",
+   "Identitas.Bahan": "https://gadgets.beebom.com/mobile/redmi-r70m-5g",
+   "Konektivitas.Inframerah": "https://www.mi.com/prod/redmi-r70m-5g/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/6244A0E09DCF7C78FF0776F648053448.jpg",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=24033"
+  }
+ },
+ "xiaomi-xiaomi-black-shark-gs3": {
+  "specs": {
+   "Layar.Refresh Rate": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Memori.RAM": null,
+   "Memori.Penyimpanan Internal": null,
+   "Baterai.Tipe": null,
+   "Baterai.Kapasitas": null,
+   "Baterai.Pengisian Kabel": null,
+   "Baterai.Pengisian Nirkabel": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Jaringan.Band 5G": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Platform.OS": null,
+   "Platform.CPU": null,
+   "Platform.GPU": null,
+   "Platform.Chipset": null,
+   "Identitas.Bahan": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Kamera Depan.Fitur": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Kamera Depan.Video": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Kamera Depan.Resolusi": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Kamera Utama.Fitur": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Kamera Utama.Video": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Kamera Utama.Konfigurasi": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch",
+   "Konektivitas.Inframerah": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch"
+  },
+  "image": {
+   "url": "https://global.blackshark.com/cdn/shop/files/IDPhotos-GS3Black1.png",
+   "page": "https://global.blackshark.com/products/black-shark-gs3-rugged-outdoor-gps-smartwatch"
+  }
+ },
+ "xiaomi-xiaomi-redmi-k90-pro-max": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-k90-pro-max/specs",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.gsmarena.com/xiaomi_redmi_k90_pro_max_5g-14252.php",
+   "Kamera Depan.Fitur": "https://www.mi.com/prod/redmi-k90-pro-max/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj1.fds.api.mi-img.com/product-images/new-product-images/redmi-k90-pro-max_90396/images/32430.png",
+   "page": "https://www.mi.com/prod/redmi-k90-pro-max"
+  }
+ },
+ "xiaomi-xiaomi-redmi-r70": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/redmi-r70-5g/specs",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.ithome.com/0/938/230.htm",
+   "Identitas.Bahan": "https://gadgets.beebom.com/mobile/redmi-r70-5g",
+   "Konektivitas.Inframerah": "https://www.mi.com/prod/redmi-r70-5g/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/B8695404A176F2127B5BCB4EF209F03F.jpg",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=24280"
+  }
+ },
+ "xiaomi-xiaomi-redmi-note-15-special": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/in/product/redmi-note-15-se-5g/",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/in/product/redmi-note-15-se-5g/specs/",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Kamera Depan.Fitur": "https://www.mi.com/in/product/redmi-note-15-se-5g/"
+  },
+  "image": {
+   "url": "https://i03.appmifile.com/924_item_in/31/03/2026/bda94b4f27266cf3e87b7d3e8d31ba87.png",
+   "page": "https://www.mi.com/in/product/redmi-note-15-se-5g/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-a7-pro-4g": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-a7-pro/specs/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure",
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/redmi-a7-pro/specs/",
+   "Identitas.Bahan": "https://gadgets.beebom.com/mobile/redmi-a7-pro",
+   "Konektivitas.Inframerah": "https://www.mi.com/global/product/redmi-a7-pro/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/276_operatorx_operatorx_opx/30/03/2026/e2f46cfb57ec4ea6d1b17a159ed462f9.png",
+   "page": "https://www.mi.com/global/product/redmi-a7-pro/specs/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-15a": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/in/product/redmi-15a-5g/specs/",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Identitas.Bahan": "https://gadgets.beebom.com/mobile/redmi-15a-5g",
+   "Konektivitas.Inframerah": "https://www.mi.com/in/product/redmi-15a-5g/specs/"
+  },
+  "image": {
+   "url": "https://i03.appmifile.com/562_item_in/26/03/2026/2ffc2f516503640c13c1d1eaaf21972a.png",
+   "page": "https://www.mi.com/in/product/redmi-15a-5g/buy/"
+  }
+ },
+ "xiaomi-xiaomi-poco-x8-pro-max": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/poco-x8-pro-max/specs/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure",
+   "Kamera Depan.Fitur": "https://www.mi.com/global/product/poco-x8-pro-max/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/30_operatorx_operatorx_opx/16/03/2026/028575995d139fa0da13462e3f77223c.png",
+   "page": "https://www.mi.com/global/product/poco-x8-pro-max/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-x8-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/poco-x8-pro/specs/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure",
+   "Kamera Depan.Fitur": "https://www.mi.com/global/product/poco-x8-pro/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/355_operatorx_operatorx_opx/16/03/2026/dd5dfd2ca5153cb14c6027e0a7fb5a13.png",
+   "page": "https://www.mi.com/global/product/poco-x8-pro/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-c85x": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://www.gsmarena.com/xiaomi_poco_c85x_5g-14535.php",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Identitas.Bahan": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/xiaomi_poco_c85x_5g-14535.php"
+  },
+  "image": null
+ },
+ "xiaomi-xiaomi-17-ultra": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/support/faq/details/KA-667490/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure/"
+  },
+  "image": {
+   "url": "https://i05.appmifile.com/423_item_uk/25/02/2026/c7d99874ebd751c344aeaa0d52148f37.png",
+   "page": "https://www.mi.com/uk/product/xiaomi-17-ultra/buy/"
+  }
+ },
+ "xiaomi-xiaomi-17": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/support/faq/details/KA-667475/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure/"
+  },
+  "image": {
+   "url": "https://i05.appmifile.com/857_item_uk/25/02/2026/a50a27571a506b25043dfff320fec311.png",
+   "page": "https://www.mi.com/uk/product/xiaomi-17/buy/"
+  }
+ },
+ "xiaomi-xiaomi-pad-8-pro": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/global/support/faq/details/KA-667493/",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/support/faq/details/KA-667493/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure",
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/xiaomi-pad-8-pro/specs/",
+   "Jaringan.Band 4G LTE": "https://www.mi.com/global/product/xiaomi-pad-8-pro/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/218_operatorx_operatorx_xm/20/02/2026/38f37b6999ec21ba8715ca36b1b9a1f2.png",
+   "page": "https://www.mi.com/global/product/xiaomi-pad-8-pro/specs/"
+  }
+ },
+ "xiaomi-xiaomi-watch-5": {
+  "specs": {
+   "Layar.Refresh Rate": "https://www.mi.com/prod/xiaomi-watch-5",
+   "Baterai.Pengisian Kabel": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Jaringan.Band 5G": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Platform.GPU": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Snapdragon-W5%2BW5-Gen1-platform-product-brief.pdf",
+   "Kamera Depan.Fitur": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Kamera Depan.Video": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Kamera Depan.Resolusi": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Kamera Utama.Fitur": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Kamera Utama.Video": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Kamera Utama.Konfigurasi": "https://www.mi.com/prod/xiaomi-watch-5/specs",
+   "Konektivitas.Inframerah": "https://www.mi.com/prod/xiaomi-watch-5/specs"
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1766648189.4489184.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=22418"
+  }
+ },
+ "xiaomi-xiaomi-black-shark-gaming-tablet": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Kabel": "https://www.notebookcheck.net/Xiaomi-releases-new-compact-gaming-tablet-globally.1234485.0.html",
+   "Baterai.Pengisian Nirkabel": "https://global.blackshark.com/products/black-shark-gaming-tablet",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Jaringan.Band 5G": "https://global.blackshark.com/products/black-shark-gaming-tablet",
+   "Jaringan.Band 4G LTE": "https://global.blackshark.com/products/black-shark-gaming-tablet",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://global.blackshark.com/products/black-shark-gaming-tablet"
+  },
+  "image": {
+   "url": "https://global.blackshark.com/cdn/shop/files/BS-Pad-8.8-_2.png",
+   "page": "https://global.blackshark.com/products/black-shark-gaming-tablet"
+  }
+ },
+ "xiaomi-xiaomi-poco-m8-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/poco-m8-pro-5g/specs/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/64_operatorx_operatorx_opx/08/01/2026/acd70211ed67695de4ebb2ee5997d15a.png",
+   "page": "https://www.mi.com/global/product/poco-m8-pro-5g/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-m8": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/poco-m8-5g/specs/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/492_operatorx_operatorx_opx/08/01/2026/3c9dc3f6540803726747516b90f093ee.png",
+   "page": "https://www.mi.com/global/product/poco-m8-5g/specs/"
+  }
+ },
+ "xiaomi-xiaomi-17-ultra-china": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/prod/xiaomi-17-ultra",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/xiaomi-17-ultra",
+   "Lainnya.SAR": null
+  },
+  "image": {
+   "url": "https://i05.appmifile.com/423_item_uk/25/02/2026/c7d99874ebd751c344aeaa0d52148f37.png",
+   "page": "https://www.mi.com/uk/product/xiaomi-17-ultra/buy/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-note-15-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-note-15-pro-5g/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/223_operatorx_operatorx_opx/08/01/2026/4c093687512b2acfcdecca0f41d6c81c.png",
+   "page": "https://www.mi.com/global/product/redmi-note-15-pro-5g/specs/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-note-15": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-note-15-5g/specs/",
+   "Kamera Depan.Fitur": null
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/562_operatorx_operatorx_opx/08/01/2026/462e7dc1130b0653c346913b8d337501.png",
+   "page": "https://www.mi.com/global/product/redmi-note-15-5g/specs/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-note-15-pro-4g": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+   "Kamera Depan.Fitur": null
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/139_operatorx_operatorx_opx/08/01/2026/a277a33b5b40a10292c428d138853406.png",
+   "page": "https://www.mi.com/global/product/redmi-note-15-pro/specs/"
+  }
+ },
+ "xiaomi-xiaomi-redmi-note-15-4g": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-note-15/specs/",
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/redmi-note-15/specs/",
+   "Identitas.Bahan": null,
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.mi.com/global/product/redmi-note-15/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/800_operatorx_operatorx_opx/08/01/2026/b79aa1573cae4278dd0c344f406337ce.png",
+   "page": "https://www.mi.com/global/product/redmi-note-15/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-c85": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Nirkabel": "https://poco.in/product-details/C85",
+   "Lainnya.SAR": "https://www.gizbot.com/latest-mobiles/poco-c85-5g-11399/",
+   "Lainnya.Model": null,
+   "Identitas.Bahan": null,
+   "Konektivitas.Inframerah": "https://poco.in/product-details/C85"
+  },
+  "image": null
+ },
+ "xiaomi-xiaomi-poco-f8-ultra": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/poco-f8-ultra/specs/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/159_operatorx_operatorx_opx/26/11/2025/874e34820d262846ae61911fcfcf1635.png",
+   "page": "https://www.mi.com/global/product/poco-f8-ultra/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-f8-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/poco-f8-pro/specs/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/881_operatorx_operatorx_opx/26/11/2025/b7f05283607065356c13e523b12b1cfa.png",
+   "page": "https://www.mi.com/global/product/poco-f8-pro/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-pad-x1": {
+  "specs": {
+   "Layar.Pelindung Layar": "https://www.mi.com/global/support/faq/details/KA-628084/",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/support/faq/details/KA-628084/",
+   "Lainnya.SAR": null,
+   "Jaringan.Band 5G": "https://www.mi.com/global/support/faq/details/KA-628084/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/701_operatorx_operatorx_xm/24/11/2025/2d3237d98415cc6ed51068cf2f0c91f9.jpg",
+   "page": "https://www.mi.com/global/product/poco-pad-x1/specs/"
+  }
+ },
+ "xiaomi-xiaomi-poco-pad-m1": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/support/faq/details/KA-628081/",
+   "Lainnya.SAR": "https://www.mi.com/global/certification/rfexposure",
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/poco-pad-m1/specs/",
+   "Jaringan.Band 4G LTE": "https://www.mi.com/global/product/poco-pad-m1/specs/",
+   "Kamera Depan.Fitur": "https://www.mi.com/global/support/faq/details/KA-628081/",
+   "Konektivitas.Inframerah": "https://www.mi.com/global/support/faq/details/KA-628081/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/708_operatorx_operatorx_xm/20/11/2025/df065334baf186b46713095499ea485d.png",
+   "page": "https://www.mi.com/global/product/poco-pad-m1/specs/"
+  }
+ },
+ "xiaomi-xiaomi-black-shark-gs3-ultra": {
+  "specs": {
+   "Layar.Refresh Rate": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Memori.RAM": null,
+   "Memori.Penyimpanan Internal": null,
+   "Baterai.Tipe": null,
+   "Baterai.Kapasitas": null,
+   "Baterai.Pengisian Kabel": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Baterai.Pengisian Nirkabel": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Jaringan.Band 5G": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Platform.OS": null,
+   "Platform.CPU": null,
+   "Platform.GPU": null,
+   "Platform.Chipset": null,
+   "Kamera Depan.Fitur": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Kamera Depan.Video": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Kamera Depan.Resolusi": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Kamera Utama.Fitur": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Kamera Utama.Video": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Kamera Utama.Konfigurasi": "https://global.blackshark.com/products/black-shark-gs3-ultra",
+   "Konektivitas.Inframerah": "https://global.blackshark.com/products/black-shark-gs3-ultra"
+  },
+  "image": {
+   "url": "https://global.blackshark.com/cdn/shop/files/01_f469a080-a175-49f8-a2e1-954e333b6ab5.png",
+   "page": "https://global.blackshark.com/products/black-shark-gs3-ultra"
+  }
+ },
+ "xiaomi-xiaomi-redmi-watch-6": {
+  "specs": {
+   "Layar.Refresh Rate": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Layar.Pelindung Layar": "https://www.mi.com/prod/redmi-watch-6/specs",
+   "Memori.RAM": null,
+   "Memori.Penyimpanan Internal": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Baterai.Pengisian Kabel": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Lainnya.SAR": null,
+   "Jaringan.Band 5G": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Platform.CPU": null,
+   "Platform.GPU": null,
+   "Platform.Chipset": null,
+   "Kamera Depan.Fitur": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Kamera Depan.Video": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Kamera Depan.Resolusi": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Kamera Utama.Fitur": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Kamera Utama.Video": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Kamera Utama.Konfigurasi": "https://www.mi.com/global/product/redmi-watch-6/specs/",
+   "Konektivitas.Inframerah": "https://www.mi.com/global/product/redmi-watch-6/specs/"
+  },
+  "image": {
+   "url": "https://i02.appmifile.com/424_operatorx_operatorx_xm/21/04/2026/fdc3a06a76593225dfd30c5250a0408d.png",
+   "page": "https://www.mi.com/global/product/redmi-watch-6/"
+  }
+ },
+ "xiaomi-xiaomi-17-pro-max": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/xiaomi-17-pro-max",
+   "Lainnya.SAR": null
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1758612893.77099256.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=21936"
+  }
+ },
+ "xiaomi-xiaomi-17-pro": {
+  "specs": {
+   "Baterai.Pengisian Nirkabel": "https://www.mi.com/prod/xiaomi-17-pro",
+   "Lainnya.SAR": null
+  },
+  "image": {
+   "url": "https://cdn.cnbj0.fds.api.mi-img.com/b2c-shopapi-pms/pms_1758612755.22399850.png",
+   "page": "https://www.mi.com/shop/buy/detail?product_id=21932"
+  }
+ },
+ "xiaomi-xiaomi-black-shark-pad-7-pro": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Kabel": "https://www.kimovil.com/en/where-to-buy-black-shark-pad-7-pro",
+   "Baterai.Pengisian Nirkabel": "https://www.kimovil.com/en/where-to-buy-black-shark-pad-7-pro",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Jaringan.Band 5G": "https://global.blackshark.com/products/black-shark-pad-7-pro",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://www.gsmarena.com/xiaomi_black_shark_pad_7_pro-14308.php"
+  },
+  "image": {
+   "url": "https://global.blackshark.com/cdn/shop/files/01_706eb53c-b4f6-4fd1-a70e-ac88735b832a.png",
+   "page": "https://global.blackshark.com/products/black-shark-pad-7-pro"
+  }
+ },
+ "xiaomi-xiaomi-black-shark-pad-7": {
+  "specs": {
+   "Layar.Pelindung Layar": null,
+   "Baterai.Pengisian Kabel": "https://www.kimovil.com/en/where-to-buy-black-shark-pad-7",
+   "Baterai.Pengisian Nirkabel": "https://www.kimovil.com/en/where-to-buy-black-shark-pad-7",
+   "Lainnya.SAR": null,
+   "Lainnya.Model": null,
+   "Jaringan.Band 5G": "https://global.blackshark.com/products/black-shark-pad-7",
+   "Kamera Depan.Fitur": null,
+   "Konektivitas.Inframerah": "https://global.blackshark.com/products/black-shark-pad-7"
+  },
+  "image": {
+   "url": "https://global.blackshark.com/cdn/shop/files/3-1.png",
+   "page": "https://global.blackshark.com/products/black-shark-pad-7"
+  }
+ }
+}
