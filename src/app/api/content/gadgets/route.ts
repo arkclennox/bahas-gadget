@@ -1,9 +1,10 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { prisma } from '@/lib/prisma'
 import { validateApiKey } from '@/lib/apikey'
+import { gadgetFullName } from '@/lib/gadget-name'
 
 function generateSlug(name: string, brand: string): string {
-  return `${brand}-${name}`
+  return gadgetFullName(brand, name)
     .toLowerCase()
     .replace(/\s+/g, '-')
     .replace(/[^a-z0-9-]/g, '')

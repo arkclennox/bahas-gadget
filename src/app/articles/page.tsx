@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import Navbar from '@/components/Navbar'
 import TopRail from '@/components/TopRail'
@@ -5,6 +6,11 @@ import Footer from '@/components/Footer'
 import { getArticleSummaries } from '@/lib/public-data'
 import ArticlesList from './ArticlesList'
 import ArticlesView from './ArticlesView'
+
+export const metadata: Metadata = {
+  title: 'Berita & Artikel',
+  alternates: { canonical: '/articles' },
+}
 
 export default async function ArticlesPage() {
   const articles = await getArticleSummaries()

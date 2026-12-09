@@ -4,7 +4,8 @@ import TopRail from '@/components/TopRail'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
-  title: 'Tentang Kami — Bahas/Gadget',
+  title: 'Tentang Kami',
+  alternates: { canonical: '/tentang-kami' },
   description: 'Bahas/Gadget adalah publikasi independen yang fokus pada ulasan smartphone dan gadget secara jujur dan mendalam.',
 }
 

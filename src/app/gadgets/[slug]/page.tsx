@@ -10,6 +10,7 @@ import RatingStars from '@/components/RatingStars'
 import CTAButtons from '@/components/CTAButtons'
 import { format } from 'date-fns'
 import { id } from 'date-fns/locale'
+import { gadgetFullName } from '@/lib/gadget-name'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -30,12 +31,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const gadget = await prisma.gadget.findFirst({ where: { slug, published: true } })
     if (!gadget) return { title: 'Gadget tidak ditemukan' }
     return {
-      title: `${gadget.brand} ${gadget.name} — Bahas/Gadget`,
+      title: gadgetFullName(gadget.brand, gadget.name),
       description: gadget.description ?? undefined,
+      alternates: { canonical: `/gadgets/${gadget.slug}` },
     }
   } catch (err) {
     if (process.env.STATIC_EXPORT === '1') throw err
-    return { title: 'Bahas/Gadget' }
+    return {}
   }
 }
 
@@ -70,7 +72,7 @@ export default async function GadgetDetailPage({ params }: Props) {
           &nbsp;/&nbsp;
           <Link href="/gadgets">Gadget</Link>
           &nbsp;/&nbsp;
-          {gadget.brand} {gadget.name}
+          {gadgetFullName(gadget.brand, gadget.name)}
         </div>
       </div>
 
@@ -109,7 +111,7 @@ export default async function GadgetDetailPage({ params }: Props) {
                       <circle cx="40" cy="128" r="2.5" />
                     </svg>
                   </div>
-                  <div className="ph-label">{gadget.brand.toUpperCase()} {gadget.name.toUpperCase()}</div>
+                  <div className="ph-label">{gadgetFullName(gadget.brand, gadget.name).toUpperCase()}</div>
                 </div>
               )}
             </div>

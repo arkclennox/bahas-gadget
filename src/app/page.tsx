@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import { prisma } from '@/lib/prisma'
@@ -8,6 +9,10 @@ import Marquee from '@/components/Marquee'
 import GadgetCard from '@/components/GadgetCard'
 import { format } from 'date-fns'
 import { id } from 'date-fns/locale'
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+}
 
 export default async function HomePage() {
   const [latestArticles, latestGadgets] = await Promise.all([

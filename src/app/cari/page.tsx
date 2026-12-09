@@ -8,7 +8,7 @@ import CariResults from './CariResults'
 import CariView from './CariView'
 
 export const metadata: Metadata = {
-  title: 'Cari — Bahas/Gadget',
+  title: 'Cari',
   robots: { index: false, follow: true },
 }
 

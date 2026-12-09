@@ -29,12 +29,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const article = await prisma.article.findFirst({ where: { slug, published: true } })
     if (!article) return { title: 'Artikel tidak ditemukan' }
     return {
-      title: `${article.title} — Bahas/Gadget`,
+      title: article.title,
       description: article.excerpt ?? undefined,
+      alternates: { canonical: `/articles/${article.slug}` },
     }
   } catch (err) {
     if (process.env.STATIC_EXPORT === '1') throw err
-    return { title: 'Bahas/Gadget' }
+    return {}
   }
 }
 

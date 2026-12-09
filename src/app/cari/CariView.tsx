@@ -17,8 +17,8 @@ export default function CariView({
 
   useEffect(() => {
     document.title = q.trim()
-      ? `"${q.trim()}" — Cari — Bahas/Gadget — Bahas Gadget`
-      : 'Cari — Bahas/Gadget — Bahas Gadget'
+      ? `"${q.trim()}" — Cari — Bahas Gadget`
+      : 'Cari — Bahas Gadget'
   }, [q])
 
   // key resets the search box when the query changes through navigation.
