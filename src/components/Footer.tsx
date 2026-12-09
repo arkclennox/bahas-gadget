@@ -34,7 +34,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="container">
-        <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 1fr', gap: 40, paddingBottom: 36 }}>
+        <div className="footer-grid">
           <div>
             <div className="wordmark" style={{ fontSize: 28 }}>
               <span>Bahas<span className="slash">/</span>Gadget</span>
@@ -59,7 +59,7 @@ export default function Footer() {
           ))}
         </div>
         <hr className="hr" />
-        <div className="mono xsmall" style={{ display: 'flex', justifyContent: 'space-between', paddingTop: 20, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--ink-mute)' }}>
+        <div className="mono xsmall" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 20px', justifyContent: 'space-between', paddingTop: 20, textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--ink-mute)' }}>
           <span>© {new Date().getFullYear()} Bahas/Gadget</span>
           <span>Dibuat dengan deadline</span>
         </div>

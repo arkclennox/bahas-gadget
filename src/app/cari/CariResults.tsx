@@ -65,7 +65,7 @@ export default function CariResults({
       {gadgets.length > 0 && (
         <div style={{ marginBottom: 48 }}>
           <div className="section-bar"><h2>Gadget</h2></div>
-          <div className="grid-4" style={{ marginTop: 20 }}>
+          <div className="grid-4 gadget-grid" style={{ marginTop: 20 }}>
             {gadgets.map(g => (
               <Link key={g.id} href={`/gadgets/${g.slug}`} style={{ display: 'block' }}>
                 <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)', border: '1px solid var(--rule)' }}>

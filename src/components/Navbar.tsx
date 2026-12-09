@@ -26,10 +26,9 @@ export default function Navbar() {
       <div className="masthead-inner">
         <Link href="/" className="wordmark" style={{ textDecoration: 'none' }}>
           <span>Bahas<span className="slash">/</span>Gadget</span>
-          <span className="sub">Vol.&nbsp;I&nbsp;·&nbsp;№&nbsp;001</span>
         </Link>
 
-        <nav className="nav">
+        <nav className="nav" aria-label="Navigasi utama">
           {NAV_ITEMS.map(item => (
             <Link
               key={item.href}
@@ -42,11 +41,11 @@ export default function Navbar() {
         </nav>
 
         <div className="mast-right">
-          <button className="search-btn" onClick={() => router.push('/cari')}>
+          <button className="search-btn" onClick={() => router.push('/cari')} aria-label="Cari gadget atau review">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <circle cx="11" cy="11" r="7" /><path d="m20 20-3-3" />
             </svg>
-            Cari gadget, review
+            <span className="search-label">Cari gadget, review</span>
             <span className="kbd">⌘K</span>
           </button>
           <ThemeToggle />

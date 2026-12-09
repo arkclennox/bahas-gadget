@@ -5,6 +5,22 @@ import Image from 'next/image'
 import type { Gadget } from '@prisma/client'
 import { gadgetFullName } from '@/lib/gadget-name'
 
+/** Specs are stored grouped ({ Layar: { Ukuran: ... } }); older rows may be flat. */
+function flatSpecs(specs: unknown): Record<string, string> {
+  const out: Record<string, string> = {}
+  if (!specs || typeof specs !== 'object') return out
+  for (const [k, v] of Object.entries(specs as Record<string, unknown>)) {
+    if (v && typeof v === 'object' && !Array.isArray(v)) {
+      for (const [field, fv] of Object.entries(v as Record<string, unknown>)) {
+        if (fv != null && String(fv).trim()) out[`${k} · ${field}`] = String(fv)
+      }
+    } else if (v != null && String(v).trim()) {
+      out[k] = String(v)
+    }
+  }
+  return out
+}
+
 export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
   const [slots, setSlots] = useState<(string | null)[]>([null, null, null])
   const [pickerOpen, setPickerOpen] = useState<number | null>(null)
@@ -21,9 +37,8 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
 
   const cols = Math.max(2, filledGadgets.length)
 
-  const allSpecKeys = Array.from(
-    new Set(filledGadgets.flatMap(g => Object.keys((g.specs as Record<string, string>) ?? {})))
-  )
+  const specsById = Object.fromEntries(filledGadgets.map(g => [g.id, flatSpecs(g.specs)]))
+  const allSpecKeys = Array.from(new Set(filledGadgets.flatMap(g => Object.keys(specsById[g.id]))))
 
   const maxRating = Math.max(...filledGadgets.map(g => g.rating ?? 0))
 
@@ -35,7 +50,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
       </div>
 
       {/* Slots */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 20, marginTop: 28 }}>
+      <div className="cmp-slots">
         {slots.map((id, i) => {
           const gadget = id ? gadgets.find(g => g.id === id) : null
           return (
@@ -57,7 +72,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
                     </button>
                   </div>
 
-                  <div style={{ margin: '16px 0' }}>
+                  <div className="cmp-media" style={{ margin: '16px 0' }}>
                     {gadget.coverImage ? (
                       <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
                         <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'contain' }} sizes="33vw" />
@@ -200,14 +215,11 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
                 {allSpecKeys.map(key => (
                   <div key={key} className="cmp-row" style={{ '--cols': cols } as React.CSSProperties}>
                     <div className="k">{key}</div>
-                    {filledGadgets.map(g => {
-                      const specs = g.specs as Record<string, string> | null
-                      return (
-                        <div key={g.id} className="v" style={{ fontSize: 13 }}>
-                          {specs?.[key] ?? '—'}
-                        </div>
-                      )
-                    })}
+                    {filledGadgets.map(g => (
+                      <div key={g.id} className="v" style={{ fontSize: 13 }}>
+                        {specsById[g.id][key] ?? '—'}
+                      </div>
+                    ))}
                   </div>
                 ))}
               </div>

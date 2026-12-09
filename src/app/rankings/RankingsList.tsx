@@ -33,20 +33,10 @@ export default function RankingsList({
     const chips = gadget.chips
 
     return (
-      <div
-        key={gadget.id}
-        style={{
-          display: 'grid',
-          gridTemplateColumns: '160px 1fr auto',
-          gap: 28,
-          alignItems: 'start',
-          padding: '30px 0',
-          borderTop: '1px solid var(--rule)',
-        }}
-      >
+      <div key={gadget.id} className="rank-row">
         <div>
           {rank != null && (
-            <span className={`rank-num${rank === 1 ? ' accent' : ''}`} style={{ fontSize: 48 }}>№&nbsp;{rank}</span>
+            <span className={`rank-num${rank === 1 ? ' accent' : ''}`} style={{ fontSize: 'clamp(28px, 6vw, 48px)' }}>№&nbsp;{rank}</span>
           )}
           {gadget.coverImage ? (
             <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)', marginTop: rank != null ? 12 : 0 }}>
@@ -68,13 +58,13 @@ export default function RankingsList({
 
         <div>
           <div className="mono xsmall uppercase mute">{gadget.brand}</div>
-          <h3 className="headline" style={{ fontSize: 30, margin: '4px 0 8px' }}>
+          <h3 className="headline" style={{ fontSize: 'clamp(20px, 5vw, 30px)', margin: '4px 0 8px' }}>
             <Link href={`/gadgets/${gadget.slug}`} style={{ textDecoration: 'none', color: 'inherit' }}>
               {gadget.name}
             </Link>
           </h3>
           {gadget.description && (
-            <p className="dek" style={{ fontSize: 17, margin: 0 }}>{gadget.description}</p>
+            <p className="dek" style={{ fontSize: 'clamp(15px, 4vw, 17px)', margin: 0 }}>{gadget.description}</p>
           )}
           {chips.length > 0 && (
             <div style={{ marginTop: 14, display: 'flex', gap: 10, flexWrap: 'wrap' }}>
@@ -85,7 +75,7 @@ export default function RankingsList({
           )}
         </div>
 
-        <div style={{ textAlign: 'right', minWidth: 120 }}>
+        <div className="rank-score">
           {gadget.rating != null && (
             <>
               <div className="score-big">
@@ -113,8 +103,8 @@ export default function RankingsList({
 
       <div className="grid-12" style={{ marginTop: 28, alignItems: 'start' }}>
         {/* Sidebar kategori */}
-        <aside style={{ gridColumn: 'span 3', borderRight: '1px solid var(--rule)', paddingRight: 20 }}>
-          <div className="mono xsmall uppercase mute" style={{ marginBottom: 12 }}>Kategori</div>
+        <aside className="rank-cats" style={{ gridColumn: 'span 3', borderRight: '1px solid var(--rule)', paddingRight: 20 }}>
+          <div className="mono xsmall uppercase mute rank-cats-label" style={{ marginBottom: 12 }}>Kategori</div>
           {categories.map(cat => {
             const isActive = cat === activeCategory
             return (
@@ -143,7 +133,7 @@ export default function RankingsList({
         {/* Daftar ranking */}
         <div style={{ gridColumn: 'span 9' }}>
           <span className="card-kicker">Kategori</span>
-          <h2 className="headline" style={{ fontSize: 52, margin: '14px 0 40px' }}>{categoryLabel}</h2>
+          <h2 className="headline" style={{ fontSize: 'clamp(30px, 7vw, 52px)', margin: '14px 0 clamp(16px, 4vw, 40px)' }}>{categoryLabel}</h2>
 
           {shown.length === 0 ? (
             <p className="dek">Belum ada gadget di kategori ini.</p>

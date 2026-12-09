@@ -57,7 +57,7 @@ export default function GadgetsList({
       {shown.length === 0 ? (
         <p className="dek" style={{ paddingTop: 40, textAlign: 'center' }}>Belum ada gadget di kategori ini.</p>
       ) : (
-        <div className="grid-3" style={{ marginTop: 28 }}>
+        <div className="grid-3 gadget-grid" style={{ marginTop: 28 }}>
           {shown.map(g => (
             <GadgetCard key={g.id} gadget={g} />
           ))}

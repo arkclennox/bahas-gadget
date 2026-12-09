@@ -15,7 +15,7 @@ interface Gadget {
 
 export default function GadgetCard({ gadget }: { gadget: Gadget }) {
   return (
-    <Link href={`/gadgets/${gadget.slug}`} style={{ display: 'block', border: '1px solid var(--rule)', padding: 20, background: 'var(--paper-2)' }}>
+    <Link href={`/gadgets/${gadget.slug}`} className="gcard">
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
         <div className="mono xsmall uppercase" style={{ color: 'var(--accent)' }}>{gadget.brand}</div>
         {gadget.rating && (
@@ -25,11 +25,11 @@ export default function GadgetCard({ gadget }: { gadget: Gadget }) {
         )}
       </div>
 
-      <h3 className="headline" style={{ fontSize: 28, margin: '6px 0 14px' }}>{gadget.name}</h3>
+      <h3 className="headline" style={{ fontSize: 'clamp(17px, 4.6vw, 28px)', margin: '6px 0 14px' }}>{gadget.name}</h3>
 
       {gadget.coverImage ? (
         <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
-          <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'contain' }} sizes="(max-width: 900px) 100vw, 25vw" />
+          <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'contain' }} sizes="(max-width: 900px) 50vw, 25vw" />
         </div>
       ) : (
         <div className="ph ph-phone" style={{ aspectRatio: '3/4' }}>
@@ -44,7 +44,7 @@ export default function GadgetCard({ gadget }: { gadget: Gadget }) {
       )}
 
       {gadget.description && (
-        <p className="dek" style={{ fontSize: 14, margin: '14px 0 0' }}>"{gadget.description.slice(0, 100)}..."</p>
+        <p className="dek gcard-dek" style={{ fontSize: 14, margin: '14px 0 0' }}>"{gadget.description.slice(0, 100)}..."</p>
       )}
 
       <div className="byline" style={{ marginTop: 10 }}>

@@ -21,7 +21,7 @@ export default function TentangKamiPage() {
 
       <div style={{ borderTop: '1px solid var(--rule)', borderBottom: '1px solid var(--rule)', background: 'var(--paper-2)' }}>
         <div className="container" style={{ padding: '60px 28px' }}>
-          <h1 className="headline" style={{ fontSize: 56, letterSpacing: '-0.03em', maxWidth: 720, lineHeight: 0.98 }}>
+          <h1 className="headline" style={{ fontSize: 'clamp(32px, 7vw, 56px)', letterSpacing: '-0.03em', maxWidth: 720, lineHeight: 0.98 }}>
             Jurnalisme gadget yang tidak dijual
           </h1>
           <p className="dek" style={{ fontSize: 20, maxWidth: 580, marginTop: 20 }}>
@@ -46,7 +46,7 @@ export default function TentangKamiPage() {
           <div className="section-bar" style={{ marginBottom: 32 }}>
             <h2>Prinsip kami</h2>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 28, marginBottom: 48 }}>
+          <div className="two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 28, marginBottom: 48 }}>
             {[
               ['Independen', 'Kami tidak menerima bayaran dari produsen untuk menulis ulasan positif. Tidak ada iklan native yang tersamar sebagai konten editorial.'],
               ['Transparan', 'Cara kami memberikan skor, metodologi pengujian, dan potensi konflik kepentingan selalu kami ungkapkan secara terbuka.'],
