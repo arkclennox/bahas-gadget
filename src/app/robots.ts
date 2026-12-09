@@ -12,6 +12,5 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     sitemap: 'https://bahasgadget.com/sitemap.xml',
-    host: 'https://bahasgadget.com',
   }
 }

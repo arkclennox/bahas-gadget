@@ -66,7 +66,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Prevent flash of wrong theme on load */}
         <script dangerouslySetInnerHTML={{ __html: `(function(){try{var t=localStorage.getItem('bg-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'amber');}catch(e){}})()` }} />
       </head>
-      <body className="min-h-screen">{children}</body>
+      {/* Browser extensions (Grammarly, password managers, …) add attributes to <body> before React loads. */}
+      <body className="min-h-screen" suppressHydrationWarning>{children}</body>
     </html>
   )
 }

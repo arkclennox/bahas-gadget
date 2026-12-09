@@ -38,7 +38,10 @@ export async function getGadgetSummaries(order: 'newest' | 'rating' = 'newest'):
   const rows = await prisma.gadget.findMany({
     where: { published: true },
     select: gadgetSelect,
-    orderBy: order === 'rating' ? { rating: 'desc' } : { createdAt: 'desc' },
+    // Rated gadgets first (best score first); unrated ones after them, newest first.
+    orderBy: order === 'rating'
+      ? [{ rating: { sort: 'desc', nulls: 'last' } }, { createdAt: 'desc' }]
+      : { createdAt: 'desc' },
   })
   return rows.map(({ specs, ...g }) => ({
     ...g,
