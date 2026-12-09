@@ -40,13 +40,25 @@ export function specSummary(specs: unknown): string | null {
 }
 
 /** Imported gadgets carry a stock line ("Smartphone Xiaomi Xiaomi Redmi Watch 6."). */
-export function hasRealDescription(description: string | null | undefined): description is string {
-  return !!description && description.trim().length >= 70
+/**
+ * The gadget `description` holds the editorial text. Its first paragraph is the lead
+ * (shown under the title and used as meta description); everything after the first
+ * blank line is the full review shown in the "Ulasan Redaksi" section.
+ */
+export function splitDescription(description: string | null | undefined): { lead: string | null; body: string | null } {
+  if (!description) return { lead: null, body: null }
+  const parts = description.replace(/\r\n/g, '\n').trim().split(/\n\s*\n/)
+  return { lead: parts[0]?.trim() || null, body: parts.slice(1).join('\n\n').trim() || null }
+}
+
+export function hasRealDescription(description: string | null | undefined): boolean {
+  const { lead } = splitDescription(description)
+  return !!lead && lead.length >= 70
 }
 
 /** Visible intro under the gadget name. */
 export function gadgetDek(g: { description: string | null; specs: unknown }): string | null {
-  return hasRealDescription(g.description) ? g.description : specSummary(g.specs)
+  return hasRealDescription(g.description) ? splitDescription(g.description).lead : specSummary(g.specs)
 }
 
 /** Meta description for the gadget page. */
@@ -66,7 +78,7 @@ export function gadgetMetaDescription(g: {
   specs: unknown
 }): string {
   const full = gadgetFullName(g.brand, g.name)
-  if (hasRealDescription(g.description)) return clipDescription(g.description as string)
+  if (hasRealDescription(g.description)) return clipDescription(splitDescription(g.description).lead as string)
   const sum = specSummary(g.specs)
   return clipDescription(sum
     ? `Spesifikasi lengkap ${full}: ${sum.charAt(0).toLowerCase()}${sum.slice(1)}`

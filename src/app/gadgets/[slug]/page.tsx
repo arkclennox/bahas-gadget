@@ -11,8 +11,9 @@ import CTAButtons from '@/components/CTAButtons'
 import { format } from 'date-fns'
 import { id } from 'date-fns/locale'
 import { gadgetFullName } from '@/lib/gadget-name'
-import { gadgetDek, gadgetMetaDescription } from '@/lib/gadget-summary'
-import { JsonLd, breadcrumbLd } from '@/lib/jsonld'
+import { gadgetDek, gadgetMetaDescription, splitDescription } from '@/lib/gadget-summary'
+import { JsonLd, breadcrumbLd, productReviewLd } from '@/lib/jsonld'
+import EditorialReview from '@/components/EditorialReview'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -66,10 +67,17 @@ export default async function GadgetDetailPage({ params }: Props) {
     Object.entries(rows).filter(([, v]) => typeof v === 'string' && v.trim() !== '')
   const fullName = gadgetFullName(gadget.brand, gadget.name)
   const dek = gadgetDek(gadget)
+  const reviewBody = splitDescription(gadget.description).body
 
   return (
     <>
       <JsonLd data={breadcrumbLd([{ name: 'Beranda', path: '/' }, { name: 'Gadget', path: '/gadgets' }, { name: fullName }])} />
+      {reviewBody && gadget.rating != null && dek && (
+        <JsonLd data={productReviewLd({
+          name: fullName, brand: gadget.brand, path: `/gadgets/${gadget.slug}`, image: gadget.coverImage,
+          summary: dek, rating: gadget.rating, reviewedAt: gadget.updatedAt,
+        })} />
+      )}
       <TopRail />
       <Navbar />
 
@@ -126,6 +134,8 @@ export default async function GadgetDetailPage({ params }: Props) {
           </div>
         </div>
       </div>
+
+      {reviewBody && <EditorialReview body={reviewBody} rating={gadget.rating} />}
 
       {/* Specs */}
       {rawSpecs && Object.keys(rawSpecs).length > 0 && (

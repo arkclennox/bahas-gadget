@@ -277,10 +277,16 @@ export default function GadgetForm({ initialData }: { initialData?: InitialData 
           <label style={labelStyle}>Deskripsi</label>
           <textarea
             value={description} onChange={e => setDescription(e.target.value)}
-            rows={3}
+            rows={12}
             style={{ ...inputStyle, resize: 'vertical', lineHeight: 1.5 }}
-            placeholder="Deskripsi singkat gadget"
+            placeholder="Paragraf pertama = ringkasan (maks. ~160 karakter), tampil di bawah judul dan di Google."
           />
+          <p style={{ fontSize: 12, color: 'var(--ink-mute)', margin: '6px 0 0', lineHeight: 1.5 }}>
+            Ulasan lengkap ditulis setelah satu baris kosong dan tampil di bagian &ldquo;Ulasan Redaksi&rdquo;.
+            Pisahkan paragraf dengan baris kosong. Daftar: tulis <code>Kelebihan:</code> atau <code>Kekurangan:</code>,
+            lalu satu poin per baris diawali <code>- </code>. Paragraf berlabel: <code>Pesaing terdekat: …</code>.
+            Tautan internal: <code>[teks](/gadgets/slug)</code>.
+          </p>
         </div>
 
         <div style={fieldStyle}>
