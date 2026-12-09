@@ -1,3 +1,4 @@
+import { clipDescription } from '@/lib/gadget-summary'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -31,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (!article) return { title: 'Artikel tidak ditemukan' }
     return {
       title: article.title,
-      description: article.excerpt ?? undefined,
+      description: article.excerpt ? clipDescription(article.excerpt) : undefined,
       alternates: { canonical: `/articles/${article.slug}` },
     }
   } catch (err) {
@@ -75,7 +76,7 @@ export default async function ArticleDetailPage({ params }: Props) {
       {/* Breadcrumb */}
       <div className="container" style={{ padding: '20px 28px' }}>
         <div className="mono xsmall uppercase mute">
-          <Link href="/">Front page</Link>
+          <Link href="/">Beranda</Link>
           &nbsp;/&nbsp;
           <Link href="/articles">Artikel</Link>
           {article.category && <> &nbsp;/&nbsp; {article.category}</>}

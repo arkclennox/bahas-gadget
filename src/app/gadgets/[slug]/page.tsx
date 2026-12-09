@@ -76,7 +76,7 @@ export default async function GadgetDetailPage({ params }: Props) {
       {/* Breadcrumb */}
       <div className="container" style={{ padding: '20px 28px' }}>
         <div className="mono xsmall uppercase mute">
-          <Link href="/">Front page</Link>
+          <Link href="/">Beranda</Link>
           &nbsp;/&nbsp;
           <Link href="/gadgets">Gadget</Link>
           &nbsp;/&nbsp;

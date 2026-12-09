@@ -50,6 +50,15 @@ export function gadgetDek(g: { description: string | null; specs: unknown }): st
 }
 
 /** Meta description for the gadget page. */
+/** Shortens text to at most `max` characters, cutting at a word boundary and adding an ellipsis. */
+export function clipDescription(text: string, max = 160): string {
+  const t = text.trim()
+  if (t.length <= max) return t
+  const cut = t.slice(0, max - 1)
+  const at = cut.lastIndexOf(' ')
+  return `${(at > max * 0.6 ? cut.slice(0, at) : cut).replace(/[\s,.;:]+$/, '')}…`
+}
+
 export function gadgetMetaDescription(g: {
   brand: string
   name: string
@@ -57,9 +66,9 @@ export function gadgetMetaDescription(g: {
   specs: unknown
 }): string {
   const full = gadgetFullName(g.brand, g.name)
-  if (hasRealDescription(g.description)) return g.description
+  if (hasRealDescription(g.description)) return clipDescription(g.description as string)
   const sum = specSummary(g.specs)
-  return sum
+  return clipDescription(sum
     ? `Spesifikasi lengkap ${full}: ${sum.charAt(0).toLowerCase()}${sum.slice(1)}`
-    : `Spesifikasi lengkap ${full}: layar, chipset, kamera, baterai, dan konektivitas.`
+    : `Spesifikasi lengkap ${full}: layar, chipset, kamera, baterai, dan konektivitas.`)
 }
