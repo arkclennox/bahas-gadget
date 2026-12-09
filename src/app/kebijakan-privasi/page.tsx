@@ -4,6 +4,7 @@ import TopRail from '@/components/TopRail'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
+  description: 'Kebijakan privasi Bahas Gadget: data yang kami kumpulkan, cookie, dan hak Anda sebagai pembaca.',
   title: 'Kebijakan Privasi',
   alternates: { canonical: '/kebijakan-privasi' },
 }

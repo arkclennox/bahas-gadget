@@ -30,7 +30,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
   return (
     <div className="container" style={{ paddingTop: 24, paddingBottom: 40 }}>
       <div className="section-bar">
-        <h2>Compare</h2>
+        <h1>Bandingkan Gadget</h1>
         <span className="meta">pilih hingga 3 gadget</span>
       </div>
 

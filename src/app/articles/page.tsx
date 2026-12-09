@@ -8,6 +8,7 @@ import ArticlesList from './ArticlesList'
 import ArticlesView from './ArticlesView'
 
 export const metadata: Metadata = {
+  description: 'Berita, panduan membeli, dan review smartphone terbaru dari redaksi Bahas Gadget.',
   title: 'Berita & Artikel',
   alternates: { canonical: '/articles' },
 }

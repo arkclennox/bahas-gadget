@@ -28,8 +28,7 @@ export default function RankingsList({
   return (
     <div className="container" style={{ paddingTop: 24, paddingBottom: 40 }}>
       <div className="section-bar">
-        <h2>Ranking · April 2026</h2>
-        <span className="meta">diperbarui bulanan</span>
+        <h1>Ranking Gadget</h1>
       </div>
 
       <div className="grid-12" style={{ marginTop: 28, alignItems: 'start' }}>
@@ -64,7 +63,7 @@ export default function RankingsList({
         {/* Daftar ranking */}
         <div style={{ gridColumn: 'span 9' }}>
           <span className="card-kicker">Kategori</span>
-          <h1 className="headline" style={{ fontSize: 52, margin: '14px 0 40px' }}>{categoryLabel}</h1>
+          <h2 className="headline" style={{ fontSize: 52, margin: '14px 0 40px' }}>{categoryLabel}</h2>
 
           {shown.length === 0 ? (
             <p className="dek">Belum ada gadget di kategori ini.</p>

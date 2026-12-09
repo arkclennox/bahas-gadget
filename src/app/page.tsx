@@ -9,9 +9,26 @@ import Marquee from '@/components/Marquee'
 import GadgetCard from '@/components/GadgetCard'
 import { format } from 'date-fns'
 import { id } from 'date-fns/locale'
+import { JsonLd, organizationLd, SITE_NAME, SITE_URL } from '@/lib/jsonld'
+import { gadgetDek } from '@/lib/gadget-summary'
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
+}
+
+const siteLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    organizationLd,
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      inLanguage: 'id-ID',
+      publisher: { '@id': organizationLd['@id'] },
+    },
+  ],
 }
 
 export default async function HomePage() {
@@ -25,7 +42,7 @@ export default async function HomePage() {
       where: { published: true },
       orderBy: { createdAt: 'desc' },
       take: 4,
-    }),
+    }).then((rows) => rows.map((g) => ({ ...g, description: gadgetDek(g) }))),
   ])
 
   const [lead, ...rest] = latestArticles
@@ -34,9 +51,15 @@ export default async function HomePage() {
 
   return (
     <>
+      <JsonLd data={siteLd} />
       <TopRail />
       <Navbar />
       <Marquee />
+      <div className="container" style={{ paddingTop: 22 }}>
+        <h1 className="mono xsmall uppercase mute" style={{ margin: 0, fontWeight: 500 }}>
+          Review, spesifikasi &amp; ranking smartphone di Indonesia
+        </h1>
+      </div>
 
       {/* ── Hero Section ── */}
       {lead ? (
@@ -59,9 +82,9 @@ export default async function HomePage() {
                 {lead.category && (
                   <span className="card-kicker">{lead.category}</span>
                 )}
-                <h1 className="headline" style={{ fontSize: 68, margin: '14px 0 14px', lineHeight: 0.98 }}>
+                <h2 className="headline" style={{ fontSize: 68, margin: '14px 0 14px', lineHeight: 0.98 }}>
                   <Link href={`/articles/${lead.slug}`}>{lead.title}</Link>
-                </h1>
+                </h2>
                 {lead.excerpt && (
                   <p className="dek" style={{ fontSize: 22, margin: 0, maxWidth: 720 }}>{lead.excerpt}</p>
                 )}

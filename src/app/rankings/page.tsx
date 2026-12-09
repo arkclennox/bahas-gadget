@@ -8,6 +8,7 @@ import RankingsList from './RankingsList'
 import RankingsView from './RankingsView'
 
 export const metadata: Metadata = {
+  description: 'Ranking smartphone dan tablet berdasarkan skor redaksi Bahas Gadget, lengkap dengan spesifikasi kunci tiap perangkat.',
   title: 'Ranking Gadget',
   alternates: { canonical: '/rankings' },
 }

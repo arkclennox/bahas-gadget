@@ -1,5 +1,6 @@
 import { prisma } from '@/lib/prisma'
 import type { ArticleSummary, GadgetSummary } from '@/lib/public-shared'
+import { gadgetDek } from './gadget-summary'
 
 export type { ArticleSummary, GadgetSummary } from '@/lib/public-shared'
 
@@ -39,7 +40,11 @@ export async function getGadgetSummaries(order: 'newest' | 'rating' = 'newest'):
     select: gadgetSelect,
     orderBy: order === 'rating' ? { rating: 'desc' } : { createdAt: 'desc' },
   })
-  return rows.map(({ specs, ...g }) => ({ ...g, chips: specChips(specs) }))
+  return rows.map(({ specs, ...g }) => ({
+    ...g,
+    description: gadgetDek({ description: g.description, specs }),
+    chips: specChips(specs),
+  }))
 }
 
 /** Published articles, newest first, in the database's own order. */

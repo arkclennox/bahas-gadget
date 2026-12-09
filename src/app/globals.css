@@ -152,6 +152,7 @@ img { max-width: 100%; display: block; }
   display: flex; align-items: baseline; justify-content: space-between;
   padding: 22px 0 12px; border-bottom: 1px solid var(--ink);
 }
+.section-bar h1,
 .section-bar h2 {
   margin: 0; font-family: var(--font-display); font-weight: 800;
   font-size: 28px; letter-spacing: -0.02em;

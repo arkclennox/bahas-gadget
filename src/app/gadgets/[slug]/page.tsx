@@ -11,6 +11,8 @@ import CTAButtons from '@/components/CTAButtons'
 import { format } from 'date-fns'
 import { id } from 'date-fns/locale'
 import { gadgetFullName } from '@/lib/gadget-name'
+import { gadgetDek, gadgetMetaDescription } from '@/lib/gadget-summary'
+import { JsonLd, breadcrumbLd } from '@/lib/jsonld'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -31,8 +33,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const gadget = await prisma.gadget.findFirst({ where: { slug, published: true } })
     if (!gadget) return { title: 'Gadget tidak ditemukan' }
     return {
-      title: gadgetFullName(gadget.brand, gadget.name),
-      description: gadget.description ?? undefined,
+      title: `${gadgetFullName(gadget.brand, gadget.name)}: Spesifikasi Lengkap`,
+      description: gadgetMetaDescription(gadget),
       alternates: { canonical: `/gadgets/${gadget.slug}` },
     }
   } catch (err) {
@@ -59,9 +61,12 @@ export default async function GadgetDetailPage({ params }: Props) {
   type GroupedSpecs = Record<string, Record<string, string>>
   const rawSpecs = gadget.specs as FlatSpecs | GroupedSpecs | null
   const isGrouped = rawSpecs && typeof Object.values(rawSpecs)[0] === 'object'
+  const fullName = gadgetFullName(gadget.brand, gadget.name)
+  const dek = gadgetDek(gadget)
 
   return (
     <>
+      <JsonLd data={breadcrumbLd([{ name: 'Beranda', path: '/' }, { name: 'Gadget', path: '/gadgets' }, { name: fullName }])} />
       <TopRail />
       <Navbar />
 
@@ -84,10 +89,10 @@ export default async function GadgetDetailPage({ params }: Props) {
               {gadget.category && <span className="card-kicker">{gadget.category}</span>}
               <div className="mono xsmall uppercase mute" style={{ marginTop: 14 }}>{gadget.brand}</div>
               <h1 className="headline" style={{ fontSize: 60, letterSpacing: '-0.03em', margin: '8px 0 14px', lineHeight: 0.98 }}>
-                {gadget.name}
+                {fullName}
               </h1>
-              {gadget.description && (
-                <p className="dek" style={{ fontSize: 20, maxWidth: 620 }}>{gadget.description}</p>
+              {dek && (
+                <p className="dek" style={{ fontSize: 20, maxWidth: 620 }}>{dek}</p>
               )}
               <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 20, alignItems: 'center' }}>
                 {gadget.rating && <RatingStars rating={gadget.rating} />}
@@ -100,7 +105,7 @@ export default async function GadgetDetailPage({ params }: Props) {
             <div style={{ gridColumn: 'span 5' }}>
               {gadget.coverImage ? (
                 <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
-                  <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'cover' }} sizes="(max-width: 900px) 100vw, 40vw" priority />
+                  <Image src={gadget.coverImage} alt={fullName} fill style={{ objectFit: 'cover' }} sizes="(max-width: 900px) 100vw, 40vw" priority />
                 </div>
               ) : (
                 <div className="ph ph-phone" style={{ aspectRatio: '3/4' }}>

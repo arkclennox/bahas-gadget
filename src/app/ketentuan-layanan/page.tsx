@@ -4,6 +4,7 @@ import TopRail from '@/components/TopRail'
 import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
+  description: 'Ketentuan layanan penggunaan situs Bahas Gadget, termasuk hak cipta konten dan batasan tanggung jawab.',
   title: 'Ketentuan Layanan',
   alternates: { canonical: '/ketentuan-layanan' },
 }
