@@ -1,0 +1,14 @@
+// Static site on Cloudflare Workers (assets only: free, no request limit).
+// Build with `npm run build:static`, publish with `npm run deploy:static`.
+{
+  "name": "bahasgadget-web",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [{ "pattern": "bahasgadget.com", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": false
+}

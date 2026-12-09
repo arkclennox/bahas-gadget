@@ -1,6 +1,8 @@
 import { MetadataRoute } from 'next'
 import { prisma } from '@/lib/prisma'
 
+export const dynamic = 'force-static'
+
 const BASE = 'https://bahasgadget.com'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

@@ -1,25 +1,31 @@
 import type { Metadata } from 'next'
-import { Inter_Tight, JetBrains_Mono, Newsreader } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
 
-const interTight = Inter_Tight({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
+// Fonts are bundled in src/app/fonts (variable WOFF2, Latin subset, from Fontsource,
+// SIL OFL 1.1) instead of next/font/google, so `npm run dev` and the static build
+// never need to download them from Google.
+const interTight = localFont({
+  src: './fonts/inter-tight-latin-wght-normal.woff2',
+  weight: '100 900',
+  style: 'normal',
   variable: '--font-inter-tight',
   display: 'swap',
 })
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
+const jetbrainsMono = localFont({
+  src: './fonts/jetbrains-mono-latin-wght-normal.woff2',
+  weight: '100 800',
+  style: 'normal',
   variable: '--font-jetbrains-mono',
   display: 'swap',
 })
 
-const newsreader = Newsreader({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  style: ['normal', 'italic'],
+const newsreader = localFont({
+  src: [
+    { path: './fonts/newsreader-latin-wght-normal.woff2', weight: '200 800', style: 'normal' },
+    { path: './fonts/newsreader-latin-wght-italic.woff2', weight: '200 800', style: 'italic' },
+  ],
   variable: '--font-newsreader',
   display: 'swap',
 })

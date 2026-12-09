@@ -13,18 +13,15 @@ import { id } from 'date-fns/locale'
 type Props = { params: Promise<{ slug: string }> }
 
 export async function generateStaticParams() {
-  try {
-    const articles = await prisma.article.findMany({
-      where: { published: true },
-      select: { slug: true },
-    })
-    return articles.map(a => ({ slug: a.slug }))
-  } catch {
-    return []
-  }
+  const articles = await prisma.article.findMany({
+    where: { published: true },
+    select: { slug: true },
+  })
+  return articles.map(a => ({ slug: a.slug }))
 }
 
-export const dynamicParams = true
+// Only published slugs exist; anything else is the static 404 page.
+export const dynamicParams = false
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   try {
@@ -35,7 +32,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: `${article.title} — Bahas/Gadget`,
       description: article.excerpt ?? undefined,
     }
-  } catch {
+  } catch (err) {
+    if (process.env.STATIC_EXPORT === '1') throw err
     return { title: 'Bahas/Gadget' }
   }
 }
