@@ -60,7 +60,7 @@ export default function CompareClient({ gadgets }: { gadgets: Gadget[] }) {
                   <div style={{ margin: '16px 0' }}>
                     {gadget.coverImage ? (
                       <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
-                        <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'cover' }} sizes="33vw" />
+                        <Image src={gadget.coverImage} alt={gadget.name} fill style={{ objectFit: 'contain' }} sizes="33vw" />
                       </div>
                     ) : (
                       <div className="ph ph-phone" style={{ aspectRatio: '3/4' }}>

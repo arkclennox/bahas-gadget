@@ -50,7 +50,7 @@ export default function ReviewsGrid({ gadgets }: { gadgets: Gadget[] }) {
               <h3 className="headline" style={{ fontSize: 28, margin: '6px 0 14px' }}>{p.name}</h3>
               {p.coverImage ? (
                 <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
-                  <Image src={p.coverImage} alt={p.name} fill style={{ objectFit: 'cover' }} sizes="(max-width: 900px) 100vw, 33vw" />
+                  <Image src={p.coverImage} alt={p.name} fill style={{ objectFit: 'contain' }} sizes="(max-width: 900px) 100vw, 33vw" />
                 </div>
               ) : (
                 <div className="ph ph-phone" style={{ aspectRatio: '3/4' }}>

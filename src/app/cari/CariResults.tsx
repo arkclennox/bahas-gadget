@@ -70,7 +70,7 @@ export default function CariResults({
               <Link key={g.id} href={`/gadgets/${g.slug}`} style={{ display: 'block' }}>
                 <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)', border: '1px solid var(--rule)' }}>
                   {g.coverImage ? (
-                    <Image src={g.coverImage} alt={g.name} fill style={{ objectFit: 'cover' }} sizes="25vw" />
+                    <Image src={g.coverImage} alt={g.name} fill style={{ objectFit: 'contain' }} sizes="25vw" />
                   ) : (
                     <div className="ph-label">{g.brand.toUpperCase()}</div>
                   )}

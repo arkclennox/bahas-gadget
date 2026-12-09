@@ -57,10 +57,13 @@ export default async function GadgetDetailPage({ params }: Props) {
     take: 3,
   })
 
-  type FlatSpecs = Record<string, string>
-  type GroupedSpecs = Record<string, Record<string, string>>
+  type FlatSpecs = Record<string, string | null>
+  type GroupedSpecs = Record<string, Record<string, string | null>>
   const rawSpecs = gadget.specs as FlatSpecs | GroupedSpecs | null
   const isGrouped = rawSpecs && typeof Object.values(rawSpecs)[0] === 'object'
+  // Rows without a value are left out instead of showing an empty cell.
+  const filledRows = (rows: Record<string, string | null>) =>
+    Object.entries(rows).filter(([, v]) => typeof v === 'string' && v.trim() !== '')
   const fullName = gadgetFullName(gadget.brand, gadget.name)
   const dek = gadgetDek(gadget)
 
@@ -105,7 +108,7 @@ export default async function GadgetDetailPage({ params }: Props) {
             <div style={{ gridColumn: 'span 5' }}>
               {gadget.coverImage ? (
                 <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
-                  <Image src={gadget.coverImage} alt={fullName} fill style={{ objectFit: 'cover' }} sizes="(max-width: 900px) 100vw, 40vw" priority />
+                  <Image src={gadget.coverImage} alt={fullName} fill style={{ objectFit: 'contain' }} sizes="(max-width: 900px) 100vw, 40vw" priority />
                 </div>
               ) : (
                 <div className="ph ph-phone" style={{ aspectRatio: '3/4' }}>
@@ -130,7 +133,10 @@ export default async function GadgetDetailPage({ params }: Props) {
           <div className="section-bar"><h2>Spesifikasi Lengkap</h2></div>
           <div style={{ fontFamily: 'var(--font-body)', fontSize: 14, marginTop: 20 }}>
             {isGrouped
-              ? Object.entries(rawSpecs as GroupedSpecs).map(([group, rows]) => (
+              ? Object.entries(rawSpecs as GroupedSpecs)
+                  .map(([group, rows]) => [group, filledRows(rows)] as const)
+                  .filter(([, rows]) => rows.length > 0)
+                  .map(([group, rows]) => (
                   <div key={group} style={{ marginBottom: 32 }}>
                     <div style={{
                       fontFamily: 'var(--font-mono)', fontSize: 10, textTransform: 'uppercase',
@@ -139,7 +145,7 @@ export default async function GadgetDetailPage({ params }: Props) {
                     }}>
                       {group}
                     </div>
-                    {Object.entries(rows).map(([k, v]) => (
+                    {rows.map(([k, v]) => (
                       <div key={k} style={{ display: 'grid', gridTemplateColumns: '220px 1fr', padding: '10px 0', borderBottom: '1px solid var(--rule)' }}>
                         <span className="mono xsmall mute" style={{ paddingRight: 16 }}>{k}</span>
                         <span style={{ lineHeight: 1.5 }}>{v}</span>
@@ -147,7 +153,7 @@ export default async function GadgetDetailPage({ params }: Props) {
                     ))}
                   </div>
                 ))
-              : Object.entries(rawSpecs as FlatSpecs).map(([k, v]) => (
+              : filledRows(rawSpecs as FlatSpecs).map(([k, v]) => (
                   <div key={k} style={{ display: 'grid', gridTemplateColumns: '220px 1fr', padding: '10px 0', borderBottom: '1px solid var(--rule)' }}>
                     <span className="mono xsmall mute" style={{ paddingRight: 16 }}>{k}</span>
                     <span style={{ lineHeight: 1.5 }}>{v}</span>

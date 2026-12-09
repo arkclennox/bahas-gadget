@@ -26,7 +26,7 @@ export function specSummary(specs: unknown): string | null {
     .replace(/\bSM\d{4}[-\w]*\s*/g, '')
     .trim()
   if (chip) parts.push(chip)
-  const ram = spec(specs, 'Memori', 'RAM')?.replace(/\s*LPDDR\S*/gi, '').trim()
+  const ram = spec(specs, 'Memori', 'RAM')?.replace(/\s*LPDDR\S*/gi, '').replace(/\s*RAM\b/gi, '').trim()
   if (ram) parts.push(`RAM ${ram}`)
   const cam = spec(specs, 'Kamera Utama', 'Konfigurasi')?.match(/^\d+(?:\.\d+)?\s?MP/i)?.[0]
   if (cam) parts.push(`kamera utama ${cam.replace(/\s/g, '')}`)

@@ -24,7 +24,7 @@ export default function CTAButtons({ ctaLinks }: { ctaLinks: unknown }) {
             key={i}
             href={link.url}
             target="_blank"
-            rel="noopener noreferrer nofollow"
+            rel="sponsored nofollow noopener noreferrer"
             className="btn btn-accent"
             style={{ paddingLeft: 20, paddingRight: 20 }}
           >
