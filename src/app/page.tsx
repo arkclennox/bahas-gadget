@@ -82,11 +82,11 @@ export default async function HomePage() {
                 {lead.category && (
                   <span className="card-kicker">{lead.category}</span>
                 )}
-                <h2 className="headline" style={{ fontSize: 68, margin: '14px 0 14px', lineHeight: 0.98 }}>
+                <h2 className="headline" style={{ fontSize: 'clamp(32px, 7vw, 68px)', margin: '14px 0 14px', lineHeight: 0.98 }}>
                   <Link href={`/articles/${lead.slug}`}>{lead.title}</Link>
                 </h2>
                 {lead.excerpt && (
-                  <p className="dek" style={{ fontSize: 22, margin: 0, maxWidth: 720 }}>{lead.excerpt}</p>
+                  <p className="dek" style={{ fontSize: 'clamp(17px, 4.5vw, 22px)', margin: 0, maxWidth: 720 }}>{lead.excerpt}</p>
                 )}
                 <div className="byline" style={{ marginTop: 18 }}>
                   {lead.publishedAt
@@ -96,7 +96,7 @@ export default async function HomePage() {
               </div>
             </div>
 
-            <aside style={{ gridColumn: 'span 4', borderLeft: '1px solid var(--rule)', paddingLeft: 28 }}>
+            <aside className="side-col" style={{ gridColumn: 'span 4', borderLeft: '1px solid var(--rule)', paddingLeft: 28 }}>
               <div className="mono xsmall uppercase mute" style={{ marginBottom: 10 }}>Paling Banyak Dibaca</div>
               <div>
                 {rest.slice(0, 4).map((a, i) => (
@@ -150,7 +150,7 @@ export default async function HomePage() {
                 </div>
                 <div style={{ marginTop: 14 }}>
                   {a.category && <span className="card-kicker">{a.category}</span>}
-                  <h2 className="headline" style={{ fontSize: 30, margin: '10px 0 8px' }}>{a.title}</h2>
+                  <h2 className="headline" style={{ fontSize: 'clamp(22px, 5.5vw, 30px)', margin: '10px 0 8px' }}>{a.title}</h2>
                   {a.excerpt && <p className="dek" style={{ fontSize: 16 }}>{a.excerpt}</p>}
                   <div className="byline" style={{ marginTop: 10 }}>
                     {a.publishedAt ? format(new Date(a.publishedAt), 'd MMMM yyyy', { locale: id }) : ''}
@@ -198,7 +198,7 @@ export default async function HomePage() {
             <h2>Gadget Terbaru</h2>
             <Link href="/gadgets" className="meta">Lihat semua →</Link>
           </div>
-          <div className="grid-4" style={{ marginTop: 24 }}>
+          <div className="grid-4 gadget-grid" style={{ marginTop: 24 }}>
             {latestGadgets.map(g => (
               <GadgetCard key={g.id} gadget={g} />
             ))}

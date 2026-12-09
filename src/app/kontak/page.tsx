@@ -40,7 +40,7 @@ export default function KontakPage() {
 
       <div style={{ borderTop: '1px solid var(--rule)', borderBottom: '1px solid var(--rule)', background: 'var(--paper-2)' }}>
         <div className="container" style={{ padding: '40px 28px' }}>
-          <h1 className="headline" style={{ fontSize: 48, letterSpacing: '-0.03em', margin: 0 }}>Hubungi Kami</h1>
+          <h1 className="headline" style={{ fontSize: 'clamp(30px, 7vw, 48px)', letterSpacing: '-0.03em', margin: 0 }}>Hubungi Kami</h1>
           <p className="dek" style={{ fontSize: 18, maxWidth: 520, marginTop: 12 }}>
             Pertanyaan, koreksi, atau ingin mengirimkan unit untuk direview? Kami baca setiap pesan.
           </p>
@@ -48,7 +48,7 @@ export default function KontakPage() {
       </div>
 
       <div className="container" style={{ padding: '60px 28px' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 60, alignItems: 'start' }}>
+        <div className="two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 60, alignItems: 'start' }}>
 
           {/* Form */}
           <div>

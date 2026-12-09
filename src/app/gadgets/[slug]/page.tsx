@@ -94,16 +94,16 @@ export default async function GadgetDetailPage({ params }: Props) {
 
       {/* Hero */}
       <div style={{ borderTop: '1px solid var(--rule)', borderBottom: '1px solid var(--rule)', background: 'var(--paper-2)' }}>
-        <div className="container" style={{ padding: '40px 28px' }}>
+        <div className="container hero-pad" style={{ padding: '40px 28px' }}>
           <div className="grid-12" style={{ alignItems: 'center' }}>
             <div style={{ gridColumn: 'span 7' }}>
               {gadget.category && <span className="card-kicker">{gadget.category}</span>}
               <div className="mono xsmall uppercase mute" style={{ marginTop: 14 }}>{gadget.brand}</div>
-              <h1 className="headline" style={{ fontSize: 60, letterSpacing: '-0.03em', margin: '8px 0 14px', lineHeight: 0.98 }}>
+              <h1 className="headline" style={{ fontSize: 'clamp(34px, 7vw, 60px)', letterSpacing: '-0.03em', margin: '8px 0 14px', lineHeight: 0.98 }}>
                 {fullName}
               </h1>
               {dek && (
-                <p className="dek" style={{ fontSize: 20, maxWidth: 620 }}>{dek}</p>
+                <p className="dek" style={{ fontSize: 'clamp(16px, 4.4vw, 20px)', maxWidth: 620 }}>{dek}</p>
               )}
               <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 20, alignItems: 'center' }}>
                 {gadget.rating && <RatingStars rating={gadget.rating} />}
@@ -113,7 +113,7 @@ export default async function GadgetDetailPage({ params }: Props) {
               </div>
             </div>
 
-            <div style={{ gridColumn: 'span 5' }}>
+            <div className="hero-media" style={{ gridColumn: 'span 5' }}>
               {gadget.coverImage ? (
                 <div style={{ position: 'relative', aspectRatio: '3/4', overflow: 'hidden', background: 'var(--paper-3)' }}>
                   <Image src={gadget.coverImage} alt={fullName} fill style={{ objectFit: 'contain' }} sizes="(max-width: 900px) 100vw, 40vw" priority />
@@ -156,7 +156,7 @@ export default async function GadgetDetailPage({ params }: Props) {
                       {group}
                     </div>
                     {rows.map(([k, v]) => (
-                      <div key={k} style={{ display: 'grid', gridTemplateColumns: '220px 1fr', padding: '10px 0', borderBottom: '1px solid var(--rule)' }}>
+                      <div key={k} className="spec-row">
                         <span className="mono xsmall mute" style={{ paddingRight: 16 }}>{k}</span>
                         <span style={{ lineHeight: 1.5 }}>{v}</span>
                       </div>
@@ -164,7 +164,7 @@ export default async function GadgetDetailPage({ params }: Props) {
                   </div>
                 ))
               : filledRows(rawSpecs as FlatSpecs).map(([k, v]) => (
-                  <div key={k} style={{ display: 'grid', gridTemplateColumns: '220px 1fr', padding: '10px 0', borderBottom: '1px solid var(--rule)' }}>
+                  <div key={k} className="spec-row">
                     <span className="mono xsmall mute" style={{ paddingRight: 16 }}>{k}</span>
                     <span style={{ lineHeight: 1.5 }}>{v}</span>
                   </div>

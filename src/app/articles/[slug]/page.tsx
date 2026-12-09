@@ -85,15 +85,15 @@ export default async function ArticleDetailPage({ params }: Props) {
 
       {/* Article Hero */}
       <div style={{ borderTop: '1px solid var(--rule)', borderBottom: '1px solid var(--rule)', background: 'var(--paper-2)' }}>
-        <div className="container" style={{ padding: '40px 28px' }}>
+        <div className="container hero-pad" style={{ padding: '40px 28px' }}>
           <div className="grid-12" style={{ alignItems: 'center' }}>
             <div style={{ gridColumn: 'span 7' }}>
               {article.category && <span className="card-kicker">{article.category}</span>}
-              <h1 className="headline" style={{ fontSize: 60, letterSpacing: '-0.03em', margin: '16px 0 14px', lineHeight: 0.98 }}>
+              <h1 className="headline" style={{ fontSize: 'clamp(32px, 7vw, 60px)', letterSpacing: '-0.03em', margin: '16px 0 14px', lineHeight: 0.98 }}>
                 {article.title}
               </h1>
               {article.excerpt && (
-                <p className="dek" style={{ fontSize: 22, maxWidth: 620 }}>{article.excerpt}</p>
+                <p className="dek" style={{ fontSize: 'clamp(17px, 4.5vw, 22px)', maxWidth: 620 }}>{article.excerpt}</p>
               )}
               <div className="byline" style={{ marginTop: 20, display: 'flex', gap: 14, flexWrap: 'wrap' }}>
                 <span>{format(new Date(publishedDate), 'd MMMM yyyy', { locale: id })}</span>

@@ -25,7 +25,7 @@ export default function BerlanggananPage() {
       <div style={{ borderTop: '1px solid var(--rule)', borderBottom: '1px solid var(--rule)', background: 'var(--paper-2)' }}>
         <div className="container" style={{ padding: '60px 28px', textAlign: 'center' }}>
           <span className="card-kicker" style={{ display: 'inline-flex', marginBottom: 20 }}>Newsletter</span>
-          <h1 className="headline" style={{ fontSize: 52, letterSpacing: '-0.03em', maxWidth: 600, margin: '0 auto 16px', lineHeight: 0.98 }}>
+          <h1 className="headline" style={{ fontSize: 'clamp(30px, 7vw, 52px)', letterSpacing: '-0.03em', maxWidth: 600, margin: '0 auto 16px', lineHeight: 0.98 }}>
             Tetap di depan kurva gadget
           </h1>
           <p className="dek" style={{ fontSize: 18, maxWidth: 480, margin: '0 auto' }}>

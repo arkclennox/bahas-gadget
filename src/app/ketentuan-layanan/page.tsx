@@ -56,7 +56,7 @@ export default function KetentuanLayananPage() {
 
       <div style={{ borderTop: '1px solid var(--rule)', borderBottom: '1px solid var(--rule)', background: 'var(--paper-2)' }}>
         <div className="container" style={{ padding: '40px 28px' }}>
-          <h1 className="headline" style={{ fontSize: 48, letterSpacing: '-0.03em', margin: 0 }}>Ketentuan Layanan</h1>
+          <h1 className="headline" style={{ fontSize: 'clamp(30px, 7vw, 48px)', letterSpacing: '-0.03em', margin: 0 }}>Ketentuan Layanan</h1>
           <div className="byline" style={{ marginTop: 14 }}>Berlaku sejak: 1 Januari 2025 · Diperbarui: April 2025</div>
         </div>
       </div>

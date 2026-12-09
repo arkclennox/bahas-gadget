@@ -19,7 +19,7 @@ export default function TopRail() {
     <div className="rail">
       <div className="rail-inner">
         <span><span className="dot" />Live reviews</span>
-        <span className="uppercase">{fmt}</span>
+        <span className="uppercase rail-date">{fmt}</span>
         <span className="spacer" />
         <Link href="/berlangganan">Berlangganan</Link>
       </div>
