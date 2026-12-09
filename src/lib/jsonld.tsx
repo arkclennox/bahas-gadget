@@ -33,3 +33,25 @@ export const organizationLd = {
   name: SITE_NAME,
   url: SITE_URL,
 }
+
+/** Product + editorial Review, only for gadgets the redaksi has reviewed and scored. */
+export function productReviewLd(g: {
+  name: string; brand: string; path: string; image?: string | null
+  summary: string; rating: number; reviewedAt: Date
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: g.name,
+    brand: { '@type': 'Brand', name: g.brand },
+    url: abs(g.path),
+    ...(g.image ? { image: abs(g.image) } : {}),
+    review: {
+      '@type': 'Review',
+      author: organizationLd,
+      datePublished: g.reviewedAt.toISOString().slice(0, 10),
+      reviewBody: g.summary,
+      reviewRating: { '@type': 'Rating', ratingValue: g.rating, bestRating: 10, worstRating: 1 },
+    },
+  }
+}

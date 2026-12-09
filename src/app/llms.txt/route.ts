@@ -1,6 +1,6 @@
 import { prisma } from '@/lib/prisma'
 import { gadgetFullName } from '@/lib/gadget-name'
-import { specSummary } from '@/lib/gadget-summary'
+import { gadgetDek } from '@/lib/gadget-summary'
 import { SITE_URL } from '@/lib/jsonld'
 
 // Built once at export time from the same data as the pages, so counts and lists always match.
@@ -16,7 +16,7 @@ export async function GET() {
   const [gadgets, articles] = await Promise.all([
     prisma.gadget.findMany({
       where: { published: true },
-      select: { slug: true, brand: true, name: true, category: true, specs: true, rating: true },
+      select: { slug: true, brand: true, name: true, category: true, specs: true, rating: true, description: true },
       orderBy: [{ category: 'asc' }, { brand: 'asc' }, { name: 'asc' }],
     }),
     prisma.article.findMany({
@@ -54,7 +54,7 @@ export async function GET() {
   for (const [category, list] of byCategory) {
     lines.push('', `## ${CATEGORY_LABEL[category] ?? category} (${list.length})`)
     for (const g of list) {
-      const summary = specSummary(g.specs)
+      const summary = gadgetDek(g)
       const score = g.rating != null ? ` Skor redaksi ${g.rating.toFixed(1)}/10.` : ''
       lines.push(`- [${gadgetFullName(g.brand, g.name)}](${SITE_URL}/gadgets/${g.slug})${summary ? `: ${summary}` : ''}${score}`)
     }
